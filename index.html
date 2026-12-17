@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIDHERMA USHUAIA SKINhouse — Tienda Oficial | Paseo del Fuego Shopping</title>
+  <meta name="description" content="Tienda oficial LIDHERMA USHUAIA SKINhouse en Paseo del Fuego Shopping. Ciencia dermocosmética, demostraciones de rutina sin cargo y envíos a domicilio sin cargo en todo Ushuaia." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="icon" type="image/png" href="./assets/image/icon.webp" />
+  <link rel="apple-touch-icon" href="./assets/image/icon.webp" />
+<!-- Open Graph / Vista previa para WhatsApp, Instagram y Facebook -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://TU-DOMINIO-O-GITHUB-PAGES.github.io/" />
+<meta property="og:title" content="LIDHERMA USHUAIA SKINhouse — Paseo del Fuego Shopping" />
+<meta property="og:description" content="Ciencia dermocosmética, rutinas completas con descuento, demostraciones sin cargo y envíos a domicilio sin cargo en todo Ushuaia." />
+<meta property="og:image" content="https://TU-DOMINIO-O-GITHUB-PAGES.github.io/assets/image/hero-skinhouse.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="es_AR" />
+
+</head>
+<body class="antialiased selection:bg-lidherma-red selection:text-white">
+
+  <!-- TOP ANNOUNCEMENT TICKER -->
+  <div class="bg-lidherma-black text-white text-[11px] font-medium tracking-[0.14em] uppercase py-2.5 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <button onclick="cycleTopTicker(-1)" aria-label="Mensaje anterior" class="text-white/60 hover:text-white transition hidden sm:inline-flex">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <a id="topTickerLink" href="#experiencia" class="mx-auto text-center truncate hover:text-white/90 transition flex items-center justify-center gap-2">
+        <span class="inline-block w-1.5 h-1.5 bg-lidherma-red shrink-0"></span>
+        <span id="topTickerText">ENVÍOS A DOMICILIO SIN CARGO EN TODO USHUAIA →</span>
+      </a>
+      <button onclick="cycleTopTicker(1)" aria-label="Siguiente mensaje" class="text-white/60 hover:text-white transition hidden sm:inline-flex">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-lidherma-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-[76px] flex items-center justify-between gap-4">
+      
+      <!-- LOGO DE TU EMPRENDIMIENTO (./assets/image/logo.png) -->
+      <a href="#inicio" class="flex items-center gap-3 shrink-0 group" aria-label="LIDHERMA USHUAIA SKINhouse Inicio">
+        <img 
+          id="headerLogoImg"
+          src="./assets/image/logo.nuevo.webp" 
+          alt="Logo LIDHERMA USHUAIA SKINhouse" 
+          class="h-10 sm:h-11 w-auto object-contain hidden"
+          onload="this.classList.remove('hidden'); document.getElementById('headerLogoFallback').classList.add('hidden');"
+          onerror="this.classList.add('hidden'); document.getElementById('headerLogoFallback').classList.remove('hidden');"
+        />
+        <div id="headerLogoFallback" class="flex items-center gap-3">
+          <svg class="w-7 h-7 sm:w-8 sm:h-8 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="32" height="32" fill="#D81E28"/>
+            <rect x="2" y="2" width="32" height="32" stroke="#111111" stroke-opacity="0.06"/>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-lg sm:text-[21px] tracking-[0.14em] leading-none text-lidherma-black">
+              LIDHERMA
+            </span>
+            <span class="font-display font-semibold text-[9px] sm:text-[10px] tracking-[0.24em] uppercase text-lidherma-red mt-1 leading-none">
+              USHUAIA SKINhouse
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Navegación -->
+      <nav class="hidden xl:flex items-center gap-6 text-[11px] font-semibold tracking-[0.12em] uppercase text-lidherma-black">
+        <a href="#catalogo" onclick="filterProducts('TODOS')" class="hover:text-lidherma-red transition py-2">Ver Tienda</a>
+        <a href="#combos" class="hover:text-lidherma-red transition py-2 text-lidherma-red">Rutinas % OFF</a>
+        <a href="#catalogo" onclick="filterProducts('HIDRATACIÓN')" class="hover:text-lidherma-red transition py-2">Hidratación</a>
+        <a href="#catalogo" onclick="filterProducts('SOLARES')" class="hover:text-lidherma-red transition py-2">Solares</a>
+        <a href="#skin-test" class="hover:text-lidherma-red transition py-2">Skin Test</a>
+        <a href="#experiencia" class="hover:text-lidherma-red transition py-2">SKINhouse Ushuaia</a>
+      </nav>
+
+      <!-- Acciones derecha -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button 
+          onclick="toggleSearchBar()"
+          aria-label="Buscar productos"
+          class="w-9 h-9 rounded-full hover:bg-lidherma-alabaster flex items-center justify-center text-lidherma-black transition"
+        >
+          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/>
+          </svg>
+        </button>
+
+        <a 
+          href="#skin-test"
+          class="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.08em] uppercase px-3.5 py-2 rounded-full border border-lidherma-black/20 hover:border-lidherma-red hover:text-lidherma-red transition"
+        >
+          <span class="w-1.5 h-1.5 rounded-full bg-lidherma-red"></span>
+          <span>Skin Test</span>
+        </a>
+
+        <button 
+          onclick="toggleOrderDrawer(true)"
+          class="inline-flex items-center gap-2 bg-lidherma-black hover:bg-lidherma-red text-white text-[11px] font-semibold tracking-[0.1em] uppercase px-4 py-2.5 rounded-full transition"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="hidden md:inline">Pedido</span>
+          <span id="cartBadge" class="bg-lidherma-red text-white text-[10px] font-bold w-5 h-5 rounded-full inline-flex items-center justify-center">0</span>
+        </button>
+
+        <button 
+          onclick="toggleMobileMenu()"
+          aria-label="Abrir menú"
+          class="xl:hidden w-9 h-9 rounded-full hover:bg-lidherma-alabaster flex items-center justify-center text-lidherma-black transition"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Buscador -->
+    <div id="headerSearchBar" class="hidden border-t border-lidherma-border bg-lidherma-alabaster/90 px-4 py-3">
+      <div class="max-w-3xl mx-auto flex items-center gap-3">
+        <svg class="w-4 h-4 text-lidherma-muted shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/>
+        </svg>
+        <input 
+          id="catalogSearchInput"
+          type="text" 
+          placeholder="Buscá por producto, línea o activo (ej. Hyalu, Vita B12, Dherma Science, Protector Solar)..."
+          oninput="handleSearchInput(this.value)"
+          class="w-full bg-transparent text-xs sm:text-sm text-lidherma-black placeholder:text-lidherma-muted outline-none"
+        />
+        <button onclick="clearSearch()" class="text-[11px] font-semibold uppercase tracking-wider text-lidherma-muted hover:text-lidherma-black">
+          Limpiar
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Móvil -->
+    <div id="mobileNavPanel" class="hidden xl:hidden border-t border-lidherma-border bg-white px-4 py-4 space-y-2.5">
+      <a href="#catalogo" onclick="filterProducts('TODOS'); toggleMobileMenu();" class="block py-1.5 text-xs font-semibold uppercase tracking-widest text-lidherma-black hover:text-lidherma-red">Ver Tienda</a>
+      <a href="#combos" onclick="toggleMobileMenu();" class="block py-1.5 text-xs font-semibold uppercase tracking-widest text-lidherma-red">Rutinas Completas % OFF</a>
+      <a href="#catalogo" onclick="filterProducts('HIDRATACIÓN'); toggleMobileMenu();" class="block py-1.5 text-xs font-semibold uppercase tracking-widest text-lidherma-black hover:text-lidherma-red">Hidratación</a>
+      <a href="#catalogo" onclick="filterProducts('SOLARES'); toggleMobileMenu();" class="block py-1.5 text-xs font-semibold uppercase tracking-widest text-lidherma-black hover:text-lidherma-red">Solares</a>
+      <a href="#skin-test" onclick="toggleMobileMenu();" class="block py-1.5 text-xs font-semibold uppercase tracking-widest text-lidherma-red">Skin Test Online</a>
+      <a href="#experiencia" onclick="toggleMobileMenu();" class="block py-1.5 text-xs font-semibold uppercase tracking-widest text-lidherma-black hover:text-lidherma-red">SKINhouse Ushuaia</a>
+    </div>
+  </header>
+
+  <!-- HERO CAROUSEL -->
+  <section id="inicio" class="relative w-full overflow-hidden bg-lidherma-black select-none" onmouseenter="pauseHero()" onmouseleave="resumeHero()">
+    <div id="heroTrack" class="flex transition-transform duration-700 ease-out">
+      
+      <!-- SLIDE 1 -->
+      <div class="w-full shrink-0 relative min-h-[540px] lg:min-h-[620px] flex items-center">
+        <img 
+          src="./assets/image/hero-skinhouse.jpg" 
+          alt="Fórmulas dermocosméticas Lidherma en estudio minimalista"
+          class="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#111111]/88 via-[#111111]/55 to-transparent"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 w-full py-16">
+          <div class="max-w-2xl space-y-5">
+            <div class="inline-flex items-center gap-2.5 bg-white/12 backdrop-blur-md border border-white/20 px-3.5 py-1.5">
+              <span class="w-2 h-2 bg-lidherma-red"></span>
+              <span class="text-[11px] font-semibold tracking-[0.2em] uppercase text-white">
+                Espacio Oficial · Paseo del Fuego Shopping
+              </span>
+            </div>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[54px] text-white uppercase tracking-[-0.02em] leading-[1.06]">
+              CIENCIA Y BELLEZA PARA TU PIEL EN EL FIN DEL MUNDO
+            </h1>
+            <p class="text-sm sm:text-base text-white/85 max-w-xl leading-relaxed font-light">
+              Fórmulas dermocosméticas desarrolladas con activos de última generación y asesoramiento personalizado en nuestro local de Ushuaia.
+            </p>
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="#catalogo" class="inline-flex items-center justify-center bg-lidherma-red hover:bg-lidherma-redDark text-white text-xs font-bold tracking-[0.14em] uppercase px-7 py-4 transition">
+                Ver Tienda
+              </a>
+              <a href="#combos" class="inline-flex items-center justify-center bg-white hover:bg-lidherma-alabaster text-lidherma-black text-xs font-bold tracking-[0.14em] uppercase px-7 py-4 transition">
+                Ver Rutinas % OFF
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="w-full shrink-0 relative min-h-[540px] lg:min-h-[620px] flex items-center">
+        <img 
+          src="./assets/image/Demostraciones-sin-cargo.jpeg" 
+          alt="Asesoramiento dermocosmético personalizado y cuidado de la piel"
+          class="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#111111]/88 via-[#111111]/55 to-transparent"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 w-full py-16">
+          <div class="max-w-2xl space-y-5">
+            <div class="inline-flex items-center gap-2.5 bg-lidherma-red px-3.5 py-1.5">
+              <span class="text-[11px] font-bold tracking-[0.2em] uppercase text-white">Beneficio Exclusivo Ushuaia</span>
+            </div>
+            <h2 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] text-white uppercase tracking-[-0.02em] leading-[1.06]">
+              DEMOSTRACIONES DE RUTINA Y ENVÍOS SIN CARGO
+            </h2>
+            <p class="text-sm sm:text-base text-white/85 max-w-xl leading-relaxed font-light">
+              Probá tu rutina ideal sin compromiso en Paseo del Fuego Shopping o recibí tu pedido sin cargo en tu domicilio en Ushuaia.
+            </p>
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="https://wa.me/5492901464146?text=Hola%20LIDHERMA%20USHUAIA%20SKINhouse!%20Quisiera%20agendar%20una%20demostraci%C3%B3n%20de%20rutina%20sin%20cargo." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white hover:bg-lidherma-alabaster text-lidherma-black text-xs font-bold tracking-[0.14em] uppercase px-7 py-4 transition">
+                Agendar Demostración
+              </a>
+              <a href="#catalogo" class="inline-flex items-center justify-center bg-lidherma-red hover:bg-lidherma-redDark text-white text-xs font-bold tracking-[0.14em] uppercase px-7 py-4 transition">
+                Pedir Ahora
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="w-full shrink-0 relative min-h-[540px] lg:min-h-[620px] flex items-center">
+        <img 
+          src="./assets/image/envios-sin-cargo.jpeg" 
+          alt="Envíos a domicilio sin cargo en Ushuaia"
+          class="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#111111]/88 via-[#111111]/55 to-transparent"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 w-full py-16">
+          <div class="max-w-2xl space-y-5">
+            <div class="inline-flex items-center gap-2.5 bg-white/12 backdrop-blur-md border border-white/20 px-3.5 py-1.5">
+              <span class="w-2 h-2 bg-lidherma-red"></span>
+              <span class="text-[11px] font-semibold tracking-[0.2em] uppercase text-white">Tarjetas de Regalo & Cupones</span>
+            </div>
+            <h2 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] text-white uppercase tracking-[-0.02em] leading-[1.06]">
+              CANJEÁ TU CUPÓN O TARJETA DE REGALO ONLINE
+            </h2>
+            <p class="text-sm sm:text-base text-white/85 max-w-xl leading-relaxed font-light">
+              ¿Recibiste un cupón o Gift Card en nuestro local? Ingresá el código en tu carrito y se descuenta automáticamente de tu compra.
+            </p>
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="#catalogo" class="inline-flex items-center justify-center bg-lidherma-red hover:bg-lidherma-redDark text-white text-xs font-bold tracking-[0.14em] uppercase px-7 py-4 transition">
+                Ir a la Tienda
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <button onclick="prevHero()" aria-label="Anterior" class="hidden sm:flex absolute left-5 top-1/2 -translate-y-1/2 z-20 w-11 h-11 bg-white/15 hover:bg-white text-white hover:text-lidherma-black backdrop-blur-md border border-white/25 items-center justify-center transition">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button onclick="nextHero()" aria-label="Siguiente" class="hidden sm:flex absolute right-5 top-1/2 -translate-y-1/2 z-20 w-11 h-11 bg-white/15 hover:bg-white text-white hover:text-lidherma-black backdrop-blur-md border border-white/25 items-center justify-center transition">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+    <div class="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2.5">
+      <button onclick="goHero(0)" aria-label="Slide 1" class="hero-indicator w-8 h-1 bg-white transition-all"></button>
+      <button onclick="goHero(1)" aria-label="Slide 2" class="hero-indicator w-3 h-1 bg-white/40 transition-all"></button>
+      <button onclick="goHero(2)" aria-label="Slide 3" class="hero-indicator w-3 h-1 bg-white/40 transition-all"></button>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="bg-lidherma-alabaster border-b border-lidherma-border py-3.5 overflow-hidden">
+    <div class="animate-marquee flex items-center gap-10 text-[11px] font-bold tracking-[0.18em] uppercase text-lidherma-black">
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> ENVÍO GRATIS EN USHUAIA</span>
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> DEMOSTRACIONES DE RUTINA SIN CARGO</span>
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> PASEO DEL FUEGO SHOPPING</span>
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> DESCUENTOS EN RUTINAS COMPLETAS</span>
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> CUPONES & TARJETAS DE REGALO</span>
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> ENVÍO GRATIS EN USHUAIA</span>
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> DEMOSTRACIONES DE RUTINA SIN CARGO</span>
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> PASEO DEL FUEGO SHOPPING</span>
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> DESCUENTOS EN RUTINAS COMPLETAS</span>
+      <span class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-lidherma-red"></span> CUPONES & TARJETAS DE REGALO</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTOS DESTACADOS -->
+  <section id="catalogo" class="py-16 lg:py-24 bg-white border-b border-lidherma-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="flex items-center gap-2 mb-2">
+            <span class="w-2.5 h-2.5 bg-lidherma-red"></span>
+            <span class="text-[11px] font-bold tracking-[0.2em] uppercase text-lidherma-red">Catálogo Seleccionado</span>
+          </div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl tracking-[-0.02em] uppercase text-lidherma-black">
+            PRODUCTOS DESTACADOS
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-lidherma-muted max-w-md">
+          Armá tu pedido online con envío a domicilio sin cargo en Ushuaia o coordiná retiro en Paseo del Fuego Shopping.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex items-center justify-between gap-4 border-b border-lidherma-border pb-4 mb-10 overflow-x-auto no-scrollbar">
+        <div id="categoryTabs" class="flex items-center gap-2"></div>
+        <span id="productCountLabel" class="text-[11px] font-semibold tracking-wider uppercase text-lidherma-muted shrink-0 hidden sm:inline"></span>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7"></div>
+
+      <!-- Empty Search -->
+      <div id="emptySearchBox" class="hidden text-center py-16 px-4 bg-lidherma-alabaster border border-lidherma-border">
+        <p class="font-display font-bold text-base uppercase tracking-wide text-lidherma-black">No encontramos coincidencias exactas</p>
+        <p class="text-xs text-lidherma-muted mt-1.5 max-w-md mx-auto">
+          Podés volver a ver todo el catálogo o consultarnos directamente por WhatsApp.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-3 mt-5">
+          <button onclick="clearSearch(); filterProducts('TODOS');" class="bg-lidherma-black text-white text-[11px] font-bold tracking-[0.12em] uppercase px-5 py-3">
+            Ver todos los productos
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN RUTINAS COMPLETAS CON DESCUENTO -->
+  <section id="combos" class="py-16 lg:py-20 bg-lidherma-alabaster border-b border-lidherma-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <div class="flex items-center gap-2 mb-2">
+            <span class="w-2.5 h-2.5 bg-lidherma-red"></span>
+            <span class="text-[11px] font-bold tracking-[0.2em] uppercase text-lidherma-red">Ahorrá con tu rutina completa</span>
+          </div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl tracking-[-0.02em] uppercase text-lidherma-black">
+            RUTINAS COMPLETAS % OFF
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-lidherma-muted max-w-md">
+          El descuento se calcula automáticamente sobre el valor de los productos incluidos.
+        </p>
+      </div>
+
+      <div id="combosGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- SKIN TEST ONLINE -->
+  <section id="skin-test" class="py-16 lg:py-24 bg-white border-b border-lidherma-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white border border-lidherma-border grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
+        <div class="lg:col-span-5 relative bg-lidherma-black text-white p-8 sm:p-10 lg:p-12 flex flex-col justify-between min-h-[360px]">
+          <img 
+            src="./assets/image/Demostraciones-sin-cargo.jpeg" 
+            alt="Diagnóstico de piel Lidherma"
+            class="absolute inset-0 w-full h-full object-cover opacity-30"
+          />
+          <div class="relative z-10 space-y-4">
+            <div class="inline-flex items-center gap-2 bg-lidherma-red px-3 py-1">
+              <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">Diagnóstico Express</span>
+            </div>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl uppercase tracking-[-0.02em] leading-tight">
+              SKIN TEST ONLINE
+            </h2>
+            <p class="text-xs sm:text-sm text-white/85 leading-relaxed font-light">
+              Descubrí tu rutina ideal Lidherma en menos de 1 minuto. Respondé 2 pasos simples para recibir una recomendación personalizada.
+            </p>
+          </div>
+          <div class="relative z-10 pt-8 border-t border-white/15 mt-8">
+            <p class="text-xs font-semibold text-white">
+              Te esperamos para una demostración sin cargo en Paseo del Fuego Shopping.
+            </p>
+          </div>
+        </div>
+        <div class="lg:col-span-7 p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+          <div class="flex items-center justify-between border-b border-lidherma-border pb-4 mb-7">
+            <div class="flex items-center gap-2 sm:gap-4 text-[11px] font-bold tracking-[0.12em] uppercase">
+              <span id="stTab1" class="text-lidherma-red">01. Tipo de Piel</span>
+              <span class="text-lidherma-border">/</span>
+              <span id="stTab2" class="text-lidherma-muted">02. Objetivo</span>
+              <span class="text-lidherma-border">/</span>
+              <span id="stTab3" class="text-lidherma-muted">03. Tu Rutina</span>
+            </div>
+            <button onclick="resetSkinTest()" class="text-[11px] font-semibold uppercase tracking-wider text-lidherma-muted hover:text-lidherma-black transition">
+              Reiniciar
+            </button>
+          </div>
+          <div id="skinTestContainer" class="animate-reveal"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA SKINHOUSE USHUAIA -->
+  <section id="experiencia" class="py-16 lg:py-24 bg-lidherma-alabaster border-b border-lidherma-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <div class="flex items-center gap-2 mb-2">
+          <span class="w-2.5 h-2.5 bg-lidherma-red"></span>
+          <span class="text-[11px] font-bold tracking-[0.2em] uppercase text-lidherma-red">Paseo del Fuego Shopping · Ushuaia</span>
+        </div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl uppercase tracking-[-0.02em] text-lidherma-black">
+          EXPERIENCIA SKINHOUSE USHUAIA
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <article class="border border-lidherma-border bg-white flex flex-col justify-between group overflow-hidden">
+          <div>
+            <div class="relative h-64 sm:h-72 overflow-hidden bg-lidherma-black">
+              <img src="./assets/image/Demostraciones-sin-cargo.jpeg" alt="Demostración de rutina" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+              <span class="absolute top-4 left-4 bg-lidherma-red text-white text-[10px] font-bold tracking-[0.18em] uppercase px-3 py-1.5">Servicio Sin Cargo</span>
+            </div>
+            <div class="p-7 sm:p-9 space-y-3">
+              <span class="text-[11px] font-bold tracking-[0.16em] uppercase text-lidherma-muted">Paseo del Fuego Shopping · Nivel 1</span>
+              <h3 class="font-display font-extrabold text-xl sm:text-2xl uppercase tracking-tight text-lidherma-black">Demostraciones de Rutina Sin Cargo</h3>
+              <p class="text-xs sm:text-sm text-lidherma-muted leading-relaxed">Probá las texturas, aromas y activos en tu propia piel con la guía de nuestras especialistas antes de comprar.</p>
+            </div>
+          </div>
+          <div class="px-7 sm:px-9 pb-8">
+            <a href="https://wa.me/5492901464146?text=Hola%20LIDHERMA%20USHUAIA%20SKINhouse!%20Quisiera%20reservar%20una%20Demostraci%C3%B3n%20de%20Rutina%20Sin%20Cargo." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-lidherma-black hover:bg-lidherma-red text-white text-xs font-bold tracking-[0.14em] uppercase py-4 px-6 transition">
+              Agendar Demostración Sin Cargo
+            </a>
+          </div>
+        </article>
+        <article class="border border-lidherma-border bg-white flex flex-col justify-between group overflow-hidden">
+          <div>
+            <div class="relative h-64 sm:h-72 overflow-hidden bg-lidherma-black">
+              <img src="./assets/image/envios-sin-cargo.jpeg" alt="Envíos sin cargo Ushuaia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+              <span class="absolute top-4 left-4 bg-lidherma-black text-white text-[10px] font-bold tracking-[0.18em] uppercase px-3 py-1.5">Entrega Sin Cargo</span>
+            </div>
+            <div class="p-7 sm:p-9 space-y-3">
+              <span class="text-[11px] font-bold tracking-[0.16em] uppercase text-lidherma-muted">Cobertura en Todo Ushuaia</span>
+              <h3 class="font-display font-extrabold text-xl sm:text-2xl uppercase tracking-tight text-lidherma-black">Envíos a Domicilio Sin Cargo</h3>
+              <p class="text-xs sm:text-sm text-lidherma-muted leading-relaxed">Coordinamos la entrega sin cargo en tu domicilio en Ushuaia o preparamos tu bolsa para retiro inmediato en el shopping.</p>
+            </div>
+          </div>
+          <div class="px-7 sm:px-9 pb-8">
+            <a href="https://wa.me/5492901464146?text=Hola%20LIDHERMA%20USHUAIA%20SKINhouse!%20Quisiera%20consultar%20por%20env%C3%ADos%20en%20Ushuaia." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-lidherma-red hover:bg-lidherma-redDark text-white text-xs font-bold tracking-[0.14em] uppercase py-4 px-6 transition">
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-lidherma-black text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="./assets/image/logo.png" alt="Logo LIDHERMA USHUAIA" class="h-9 w-auto object-contain hidden" onload="this.classList.remove('hidden'); this.nextElementSibling.classList.add('hidden');" />
+            <div class="flex items-center gap-3">
+              <span class="w-6 h-6 bg-lidherma-red inline-block shrink-0"></span>
+              <div>
+                <p class="font-display font-extrabold text-base tracking-[0.14em] leading-none">LIDHERMA</p>
+                <p class="font-display font-semibold text-[9px] tracking-[0.24em] uppercase text-lidherma-red mt-1">USHUAIA SKINhouse</p>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs text-white/70 leading-relaxed">Espacio oficial Lidherma en Tierra del Fuego. Asesoramiento profesional y envíos sin cargo en Ushuaia.</p>
+          <div class="text-xs text-white/85 space-y-1 pt-1">
+            <p class="font-semibold text-white">Paseo del Fuego Shopping · Nivel 1</p>
+            <p class="text-white/65">Av. Perito Moreno 1460, Ushuaia</p>
+            <p class="text-white/65">Todos los días de 11:00 a 21:00 hs</p>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-xs tracking-[0.16em] uppercase text-white mb-4">Categorías</h4>
+          <ul class="space-y-2.5 text-xs text-white/70">
+            <li><a href="#catalogo" onclick="filterProducts('TODOS')" class="hover:text-white transition">Ver Tienda</a></li>
+            <li><a href="#combos" class="hover:text-white transition">Rutinas Completas % OFF</a></li>
+            <li><a href="#catalogo" onclick="filterProducts('HIDRATACIÓN')" class="hover:text-white transition">Hidratación Profunda</a></li>
+            <li><a href="#catalogo" onclick="filterProducts('ANTIAGE')" class="hover:text-white transition">Antiage & Firmeza</a></li>
+            <li><a href="#catalogo" onclick="filterProducts('SOLARES')" class="hover:text-white transition">Solares Dherma Sun</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-xs tracking-[0.16em] uppercase text-white mb-4">Ayuda y Beneficios</h4>
+          <ul class="space-y-2.5 text-xs text-white/70">
+            <li><a href="#experiencia" class="hover:text-white transition">Envíos sin cargo en Ushuaia</a></li>
+            <li><a href="#experiencia" class="hover:text-white transition">Demostraciones de rutina</a></li>
+            <li><a href="#skin-test" class="hover:text-white transition">Skin Test Online</a></li>
+          </ul>
+        </div>
+        <div class="space-y-4">
+          <h4 class="font-display font-bold text-xs tracking-[0.16em] uppercase text-white mb-4">Contacto Directo</h4>
+          <div class="space-y-2 text-xs text-white/75">
+            <p>WhatsApp: <a href="https://wa.me/5492901464146" target="_blank" class="text-white font-semibold hover:text-lidherma-red transition">+54 9 2901 46-4146</a></p>
+            <p>Instagram: <a href="https://www.instagram.com/lidherma.ushuaia.paseodelfuego/" target="_blank" class="text-white font-semibold hover:text-lidherma-red transition">@lidherma.ushuaia.paseodelfuego</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-white/50">
+        <p>© 2026 LIDHERMA USHUAIA SKINhouse · Paseo del Fuego Shopping.</p>
+        <p>Ushuaia, Tierra del Fuego, Argentina.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a 
+    href="https://wa.me/5492901464146?text=Hola%20LIDHERMA%20USHUAIA%20SKINhouse!%20Quisiera%20asesoramiento."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Consultar por WhatsApp"
+    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 bg-lidherma-whatsapp hover:bg-lidherma-whatsappDark text-white text-xs font-bold tracking-wider uppercase px-4 py-3.5 rounded-full shadow-xl transition hover:scale-105"
+  >
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- CARRITO SLIDE-OVER -->
+  <div id="orderDrawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleOrderDrawer(false)" class="absolute inset-0 bg-black/50 backdrop-blur-xs"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col">
+      
+      <div class="px-6 py-4 border-b border-lidherma-border flex items-center justify-between">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 bg-lidherma-red"></span>
+            <h3 class="font-display font-extrabold text-sm tracking-[0.12em] uppercase text-lidherma-black">Tu Pedido Online</h3>
+          </div>
+          <p class="text-[11px] text-lidherma-muted mt-0.5">LIDHERMA USHUAIA SKINhouse</p>
+        </div>
+        <button onclick="toggleOrderDrawer(false)" aria-label="Cerrar carrito" class="w-8 h-8 hover:bg-lidherma-alabaster flex items-center justify-center text-lidherma-black">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Contenido scrolleable del carrito -->
+      <div class="flex-1 overflow-y-auto p-5 space-y-4">
+        <div id="drawerItemsList" class="space-y-3"></div>
+
+        <!-- Cupón o Tarjeta de Regalo -->
+        <div class="bg-lidherma-alabaster border border-lidherma-border p-3.5 space-y-2">
+          <label for="couponInput" class="text-[10px] font-bold tracking-[0.14em] uppercase text-lidherma-black block">
+            Cupón de Descuento / Tarjeta de Regalo
+          </label>
+          <div class="flex gap-2">
+            <input 
+              id="couponInput"
+              type="text" 
+              placeholder="Ej: BIENVENIDA10 o GIFT15000"
+              class="flex-1 bg-white border border-lidherma-border focus:border-lidherma-black px-3 py-2 text-xs uppercase outline-none"
+            />
+            <button 
+              type="button"
+              onclick="applyCoupon()"
+              class="bg-lidherma-black hover:bg-lidherma-red text-white text-[10px] font-bold tracking-[0.12em] uppercase px-4 py-2 transition"
+            >
+              Aplicar
+            </button>
+          </div>
+          <div id="couponFeedback" class="text-[11px] hidden"></div>
+        </div>
+
+        <!-- Datos de Entrega -->
+        <div class="space-y-3 border-t border-lidherma-border pt-4">
+          <p class="text-[10px] font-bold tracking-[0.14em] uppercase text-lidherma-black">Datos para la entrega</p>
+          
+          <div class="grid grid-cols-2 gap-2">
+            <label class="cursor-pointer">
+              <input type="radio" name="deliveryMode" value="ENVIO" checked onchange="toggleDeliveryAddress()" class="peer sr-only" />
+              <div class="text-center border border-lidherma-border peer-checked:border-lidherma-black peer-checked:bg-lidherma-black peer-checked:text-white py-2.5 px-2 text-[10px] font-bold uppercase tracking-wider transition">
+                Envío a Domicilio
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="deliveryMode" value="RETIRO" onchange="toggleDeliveryAddress()" class="peer sr-only" />
+              <div class="text-center border border-lidherma-border peer-checked:border-lidherma-black peer-checked:bg-lidherma-black peer-checked:text-white py-2.5 px-2 text-[10px] font-bold uppercase tracking-wider transition">
+                Retiro en Shopping
+              </div>
+            </label>
+          </div>
+
+          <input 
+            id="orderCustomerName"
+            type="text" 
+            placeholder="Nombre y Apellido *"
+            class="w-full bg-white border border-lidherma-border focus:border-lidherma-black px-3.5 py-2.5 text-xs outline-none"
+          />
+
+          <div id="deliveryAddressWrap">
+            <input 
+              id="orderCustomerAddress"
+              type="text" 
+              placeholder="Dirección y barrio en Ushuaia *"
+              class="w-full bg-white border border-lidherma-border focus:border-lidherma-black px-3.5 py-2.5 text-xs outline-none"
+            />
+          </div>
+        </div>
+
+        <!-- Selector de Medio de Pago -->
+        <div class="space-y-2 border-t border-lidherma-border pt-4">
+          <p class="text-[10px] font-bold tracking-[0.14em] uppercase text-lidherma-black">
+            Medio de pago
+          </p>
+          <div class="grid grid-cols-3 gap-1.5">
+            <label class="cursor-pointer">
+              <input type="radio" name="paymentMode" value="TRANSFERENCIA" checked onchange="togglePaymentDetails()" class="peer sr-only" />
+              <div class="text-center border border-lidherma-border peer-checked:border-lidherma-black peer-checked:bg-lidherma-black peer-checked:text-white py-2 px-1 text-[10px] font-bold uppercase tracking-wider transition">
+                Transferencia
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="paymentMode" value="EFECTIVO" onchange="togglePaymentDetails()" class="peer sr-only" />
+              <div class="text-center border border-lidherma-border peer-checked:border-lidherma-black peer-checked:bg-lidherma-black peer-checked:text-white py-2 px-1 text-[10px] font-bold uppercase tracking-wider transition">
+                Efectivo
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="paymentMode" value="TARJETA" onchange="togglePaymentDetails()" class="peer sr-only" />
+              <div class="text-center border border-lidherma-border peer-checked:border-lidherma-black peer-checked:bg-lidherma-black peer-checked:text-white py-2 px-1 text-[10px] font-bold uppercase tracking-wider transition">
+                Tarjeta
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Datos para Transferencia (visible solo si elige Transferencia) -->
+        <div id="bankDetailsWrap" class="bg-lidherma-alabaster border border-lidherma-border p-3 space-y-1.5 text-[11px]">
+          <p class="font-bold uppercase tracking-wider text-lidherma-black text-[10px]">
+            Datos para Transferencia
+          </p>
+          <p class="text-lidherma-muted">
+            <strong class="text-lidherma-black">Titular:</strong> <span id="bankTitular"></span>
+          </p>
+          <div class="flex items-center justify-between gap-2">
+            <span class="truncate text-lidherma-muted">
+              <strong class="text-lidherma-black">Alias:</strong> <span id="bankAlias" class="font-mono text-lidherma-black"></span>
+            </span>
+            <button type="button" onclick="copyBankData('alias')" class="text-[10px] font-bold uppercase text-lidherma-red hover:underline shrink-0">
+              Copiar
+            </button>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="truncate text-lidherma-muted">
+              <strong class="text-lidherma-black">CBU:</strong> <span id="bankCbu" class="font-mono text-lidherma-black"></span>
+            </span>
+            <button type="button" onclick="copyBankData('cbu')" class="text-[10px] font-bold uppercase text-lidherma-red hover:underline shrink-0">
+              Copiar
+            </button>
+          </div>
+        </div>
+
+        <p id="formErrorMsg" class="text-[11px] text-lidherma-red font-semibold hidden"></p>
+      </div>
+
+      <!-- Resumen de Totales & Botón WhatsApp -->
+      <div class="p-5 border-t border-lidherma-border bg-lidherma-alabaster space-y-3">
+        <div class="space-y-1.5 text-xs">
+          <div class="flex justify-between text-lidherma-muted">
+            <span>Subtotal</span>
+            <span id="summarySubtotal">$0</span>
+          </div>
+          <div id="summaryDiscountRow" class="flex justify-between text-lidherma-red font-semibold hidden">
+            <span id="summaryDiscountLabel">Descuento cupón</span>
+            <span id="summaryDiscountValue">-$0</span>
+          </div>
+          <div class="flex justify-between text-lidherma-muted">
+            <span>Envío en Ushuaia</span>
+            <span class="text-lidherma-red font-bold">SIN CARGO</span>
+          </div>
+          <div class="flex justify-between font-display font-extrabold text-base text-lidherma-black pt-1.5 border-t border-lidherma-border">
+            <span>TOTAL</span>
+            <span id="summaryTotal">$0</span>
+          </div>
+        </div>
+
+        <button 
+          onclick="sendWhatsAppOrder()"
+          class="w-full bg-lidherma-whatsapp hover:bg-lidherma-whatsappDark text-white text-xs font-bold tracking-[0.14em] uppercase py-3.5 px-5 flex items-center justify-center gap-2 transition shadow-sm"
+        >
+          <span>ENVIAR PEDIDO POR WHATSAPP</span>
+        </button>
+
+        <div class="flex items-center justify-between text-[11px] text-lidherma-muted">
+          <button onclick="clearOrder()" class="hover:text-lidherma-red transition">Vaciar carrito</button>
+          <span>Atención directa · 2901 46-4146</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DETALLE DE PRODUCTO -->
+  <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeProductModal()" class="absolute inset-0 bg-black/55 backdrop-blur-xs"></div>
+    <div class="relative bg-white border border-lidherma-border max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl animate-reveal">
+      <button onclick="closeProductModal()" aria-label="Cerrar detalle" class="absolute top-4 right-4 w-9 h-9 hover:bg-lidherma-alabaster flex items-center justify-center text-lidherma-black">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toastBanner" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-lidherma-black text-white text-xs font-semibold tracking-wider uppercase px-5 py-3 shadow-xl opacity-0 pointer-events-none transition-opacity duration-300 flex items-center gap-2">
+    <span class="w-2 h-2 bg-lidherma-red"></span>
+    <span id="toastText">Producto agregado</span>
+  </div>
+
+  <script src="./assets/script.js"></script>
+</body>
+</html>

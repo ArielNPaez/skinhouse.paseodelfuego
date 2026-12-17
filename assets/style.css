@@ -1,0 +1,24 @@
+   body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #111111;
+      background-color: #FFFFFF;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 32s linear infinite;
+    }
+    .animate-marquee:hover { animation-play-state: paused; }
+    @keyframes panelReveal {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-reveal { animation: panelReveal 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+    

@@ -34,7 +34,7 @@
       cbu: '0000003100012345678901'
     };
 
-    // Agrupación de tus 26 carpetas exactas en 5 Secciones Madre
+    // Agrupación de carpetas en 5 Secciones Madre
     const PARENT_CATEGORIES = [
       { id: 'TODOS', label: 'Todo el Catálogo', lines: [] },
       {
@@ -80,7 +80,7 @@
     ];
 
     // =========================================================================
-    //  CATÁLOGO COMPLETO CON TUS RUTAS EXACTAS DE IMAGEN
+    //  CATÁLOGO COMPLETO CON DATOS ACTUALIZADOS DEL VADEMÉCUM OFICIAL
     // =========================================================================
     const PRODUCTS = [
       // ACNEX DEPURE
@@ -90,12 +90,12 @@
         category: 'ACNEX DEPURE',
         badge: 'DESTACADO',
         name: 'Acnex Depure Control Cover',
-        benefit: 'Corrector secativo con color que disimula imperfecciones y ayuda a controlar la oleosidad localizada.',
-        size: '4 g',
+        benefit: 'Lápiz secativo con pigmentos que se adaptan al tono de la piel. Contiene filtro físico y ayuda a equilibrar la secreción sebácea.',
+        size: '2 g',
         precio: 21500,
         descuento: 0,
-        actives: ['Ácido Salicílico', 'Niacinamida', 'Pigmentos Correctores'],
-        usage: 'Aplicá puntualmente sobre la imperfección y difuminá suavemente.',
+        actives: ['Ácido Salicílico', 'Óxido de Zinc'],
+        usage: 'Aplicar en la zona puntual a corregir. Día y noche.',
         imagen: 'acnex_depure_control_cover_foto_producto.png'
       },
       {
@@ -104,12 +104,12 @@
         category: 'ACNEX DEPURE',
         badge: 'ENVÍO SIN CARGO',
         name: 'Acnex Depure Control Topic',
-        benefit: 'Gel de aplicación puntual que descongestiona, purifica y acelera la resolución de imperfecciones.',
+        benefit: 'Gel secativo con activos queratolíticos, calmantes y antimicrobianos que inhiben la producción de sebo y minimizan el enrojecimiento.',
         size: '15 g',
         precio: 20900,
         descuento: 0,
-        actives: ['Ácido Salicílico', 'Niacinamida', 'Azeloglicina'],
-        usage: 'Colocá directamente sobre la zona a tratar 1 o 2 veces por día.',
+        actives: ['Ácido Salicílico', 'Péptidos de Zinc'],
+        usage: 'Topicar las lesiones inflamatorias dos veces por día.',
         imagen: 'lidherma_acnex_depure_control_topic.jpg'
       },
       {
@@ -118,12 +118,12 @@
         category: 'ACNEX DEPURE',
         badge: 'DESTACADO',
         name: 'Acnex Depure Intensive Cleanser',
-        benefit: 'Gel de higiene profunda que purifica poros y equilibra la oleosidad sin resecar la piel.',
+        benefit: 'Gel de higiene profunda con extractos calmantes y activos antiseborreicos que ayudan a controlar el sebo y prevenir lesiones.',
         size: '100 g',
         precio: 22900,
         descuento: 0,
-        actives: ['Ácido Salicílico', 'Niacinamida', 'Extracto de Sauce'],
-        usage: 'Masajeá sobre el rostro húmedo mañana y noche y enjuagá con agua tibia.',
+        actives: ['Ácido Salicílico', 'Péptidos de Zinc'],
+        usage: 'Aplicar durante unos minutos con suaves movimientos de rotación y enjuagar con agua a temperatura ambiente.',
         imagen: 'lidherma_acnex_depure_intensive_cleaner.jpg'
       },
 
@@ -134,12 +134,12 @@
         category: 'ACTIVOS CONCENTRADOS',
         badge: 'CONCENTRADO',
         name: 'Argireline Amplified',
-        benefit: 'Péptido concentrado de efecto tensor que atenúa líneas de expresión dinámicas.',
+        benefit: 'Solución concentrada antiage global de intenso efecto lifting que suaviza las arrugas de expresión.',
         size: '30 ml',
         precio: 34500,
         descuento: 0,
-        actives: ['Acetil Hexapéptido-8 Amplificado'],
-        usage: 'Aplicá 2 a 3 gotas en frente, entrecejo y contorno ocular mañana y noche.',
+        actives: ['Argireline Amplified® (Acetyl Hexapeptide-8)'],
+        usage: 'Aplicar algunas gotas sobre el rostro y distribuir de manera pareja hasta su completa dispersión.',
         imagen: 'lidherma_ac_argireline_amplified.png'
       },
       {
@@ -148,12 +148,12 @@
         category: 'ACTIVOS CONCENTRADOS',
         badge: 'NUEVO',
         name: 'Ácido Tranexámico',
-        benefit: 'Sérum despigmentante que ayuda a unificar el tono y reducir manchas persistentes.',
+        benefit: 'Solución despigmentante que ayuda a regular la pigmentación e inhibe el aumento de melanina para un tono uniforme.',
         size: '30 ml',
         precio: 35900,
         descuento: 0,
-        actives: ['Ácido Tranexámico', 'Niacinamida'],
-        usage: 'Distribuí 3 gotas sobre la piel limpia antes de tu crema habitual y usá FPS de día.',
+        actives: ['Ácido Tranexámico'],
+        usage: 'Aplicar algunas gotas sobre el rostro por la noche y distribuir de manera pareja hasta su completa dispersión.',
         imagen: 'lidherma_ac_tranexamico.png'
       },
       {
@@ -162,12 +162,12 @@
         category: 'ACTIVOS CONCENTRADOS',
         badge: 'DESTACADO',
         name: 'Vitamina C Complex',
-        benefit: 'Potente antioxidante que aporta luminosidad inmediata y protege del estrés oxidativo.',
+        benefit: 'Solución antioxidante y afirmante que disminuye la producción de melanina y otorga luminosidad y aspecto juvenil.',
         size: '30 ml',
         precio: 34900,
         descuento: 0,
-        actives: ['Vitamina C Estabilizada', 'Antioxidantes'],
-        usage: 'Aplicá por la mañana sobre rostro, cuello y escote antes del protector solar.',
+        actives: ['Alfa Arbutina', 'Ethyl Ascorbic Acid'],
+        usage: 'Aplicar algunas gotas sobre el rostro y distribuir de manera pareja hasta su completa dispersión.',
         imagen: 'lidherma_ac_vitamina_c_complex.jpg'
       },
 
@@ -178,12 +178,12 @@
         category: 'AQUA SHOT',
         badge: 'NUEVO',
         name: 'Aqua Shot Gel Scrub',
-        benefit: 'Exfoliante facial hidratante que renueva suavemente la superficie de la piel.',
-        size: '70 g',
+        benefit: 'Gel exfoliante suave de uso frecuente para eliminar impurezas, suavizar y mejorar el aspecto de la piel.',
+        size: '100 g',
         precio: 24500,
         descuento: 0,
-        actives: ['Microesferas Suaves', 'Agentes Hidratantes'],
-        usage: 'Masajeá suavemente sobre piel húmeda 1 a 2 veces por semana y enjuagá.',
+        actives: ['Micropartículas de semilla de jojoba', 'Arginina'],
+        usage: 'Aplicar sobre el rostro con suaves maniobras durante no más de 2 minutos. Retirar con agua.',
         imagen: 'aquashot_gel_scrub_nuevo_packaging.png'
       },
       {
@@ -192,12 +192,12 @@
         category: 'AQUA SHOT',
         badge: 'HIDRATACIÓN',
         name: 'Aqua Shot Crema Corporal Hidratante',
-        benefit: 'Emulsión corporal de rápida absorción que retiene la humedad y deja la piel sedosa.',
-        size: '250 g',
+        benefit: 'Crema corporal hidratante de alta tecnología que retiene y equilibra el agua, devolviendo elasticidad y suavidad.',
+        size: '280 g',
         precio: 26900,
         descuento: 0,
-        actives: ['Complejo Hidratante', 'Glicerina'],
-        usage: 'Aplicá en todo el cuerpo después del baño con suaves masajes.',
+        actives: ['Arginina', 'Isoestearato de Isoestearilo'],
+        usage: 'Aplicar una cantidad adecuada sobre las zonas deseadas y masajear hasta su total penetración.',
         imagen: 'lidherma_aqua_shot_crema_corporal_hidratante.jpg'
       },
       {
@@ -206,12 +206,12 @@
         category: 'AQUA SHOT',
         badge: 'DESTACADO',
         name: 'Aqua Shot Face Cream',
-        benefit: 'Textura gel-crema fresca que retiene el agua intracelular durante 24 horas.',
+        benefit: 'Crema hidratante preventiva para piel joven que retiene y equilibrar el agua según la humedad del ambiente.',
         size: '50 g',
         precio: 27900,
         descuento: 0,
-        actives: ['Aquaporinas', 'Ácido Hialurónico', 'Vitamina E'],
-        usage: 'Aplicá diariamente sobre piel limpia como hidratante principal.',
+        actives: ['Arginina', 'Isoestearato de Isoestearilo'],
+        usage: 'Aplicar sobre la piel limpia de rostro, cuello y escote. Uso diario.',
         imagen: 'lidherma_aqua_shot_face_cream.jpg'
       },
 
@@ -222,12 +222,12 @@
         category: 'BIOSMOTIC',
         badge: 'DESTACADO',
         name: 'Biosmotic Water Booster',
-        benefit: 'Potenciador acuoso que mejora la hidratación profunda y la elasticidad cutánea.',
-        size: '30 g',
+        benefit: 'Loción de hidratación profunda y prolongada con activo biotecnológico osmoprotector que mejora la elasticidad.',
+        size: '125 ml',
         precio: 32900,
         descuento: 0,
-        actives: ['Complejo Osmoprotector', 'Ácido Hialurónico'],
-        usage: 'Aplicá unas gotas antes de tu crema hidratante habitual mañana y noche.',
+        actives: ['Activo posbiótico', 'Carrageninas'],
+        usage: 'Aplicar sobre la piel limpia del rostro. Día y noche.',
         imagen: 'lidherma_biosmotic_water_booster.jpg'
       },
       {
@@ -236,12 +236,12 @@
         category: 'BIOSMOTIC',
         badge: 'HIDRATACIÓN',
         name: 'Biosmotic Water Drops',
-        benefit: 'Emulsión ultra liviana que se transforma en gotas de agua al contacto con la piel.',
-        size: '50 g',
+        benefit: 'Gel fluido de hidratación profunda, instantánea y duradera con acción osmoprotectora.',
+        size: '30 g',
         precio: 31500,
         descuento: 0,
-        actives: ['Osmolitos Naturales', 'Ácido Hialurónico'],
-        usage: 'Distribuí suavemente sobre rostro y cuello limpios.',
+        actives: ['Activo posbiótico', 'Carrageninas', 'Ácido Hialurónico', 'Pantenol'],
+        usage: 'Aplicar sobre la piel limpia del rostro, cuello y escote. Día y noche.',
         imagen: 'lidherma_biosmotic_water_drops.jpg'
       },
 
@@ -252,12 +252,12 @@
         category: 'CELLACTIVE',
         badge: 'HIGIENE',
         name: 'Cellactive Cleansing Gel',
-        benefit: 'Gel de limpieza facial suave que elimina impurezas respetando la barrera protectora.',
-        size: '150 g',
+        benefit: 'Gel de limpieza profunda que protege la barrera cutánea sin irritar y remueve impurezas y maquillaje.',
+        size: '100 g',
         precio: 23900,
         descuento: 0,
-        actives: ['Tensioactivos Suaves', 'Complejo Revitalizante'],
-        usage: 'Aplicá sobre rostro húmedo, masajeá y enjuagá con abundante agua.',
+        actives: ['Brotes de soja'],
+        usage: 'Humedecer la piel y dispersar el gel masajeando suavemente. Retirar con discos de algodón y enjuagar.',
         imagen: 'lidherma_cellactive_cleansing_gel1_450xauto.jpg'
       },
 
@@ -267,13 +267,13 @@
         line: 'COLLAGEN',
         category: 'COLLAGEN',
         badge: 'NUEVO',
-        name: 'Collagen Glow Milk',
-        benefit: 'Leche hidratante con colágeno que aporta firmeza, suavidad y un efecto glow luminoso.',
-        size: '30 g',
+        name: 'Collagen+ Glow Milk',
+        benefit: 'Leche facial ultraliviana con efecto glow que mantiene la firmeza, elasticidad y suavidad. 95% origen natural.',
+        size: '30 ml',
         precio: 33900,
         descuento: 0,
-        actives: ['Colágeno Hidrolizado', 'Péptidos'],
-        usage: 'Aplicá mañana y noche sobre la piel limpia de rostro y cuello.',
+        actives: ['Colágeno vegetal de acacia', 'Complejo péptido-colágeno 5D'],
+        usage: 'Aplicar sobre la piel limpia de rostro, cuello y escote, una o dos veces al día.',
         imagen: 'colllagen_glow_milk_adaptada.png'
       },
 
@@ -284,12 +284,12 @@
         category: 'DHERMA SCIENCE',
         badge: 'ENVÍO SIN CARGO',
         name: 'Dherma Science Eye Drone Technology',
-        benefit: 'Tratamiento específico para el contorno de ojos que atenúa arrugas finas y ojeras.',
+        benefit: 'Contorno de ojos antiage con tecnología dron y aplicador que minimiza arrugas y reafirma la piel de los párpados.',
         size: '15 g',
         precio: 38900,
         descuento: 0,
-        actives: ['Péptidos Encapsulados', 'Cafeína', 'Silicio Orgánico'],
-        usage: 'Aplicá con suaves toques alrededor del contorno ocular mañana y noche.',
+        actives: ['Extracto de Abisinia', 'Isoestearato de Isoestearilo', 'Palmitoyl Hexapéptido-52'],
+        usage: 'Aplicar suavemente sobre el contorno del ojo y masajear con el aplicador 1 o 2 veces por día.',
         imagen: 'lidherma_dherma_science_eye_drone1_680xauto.jpg'
       },
       {
@@ -298,12 +298,12 @@
         category: 'DHERMA SCIENCE',
         badge: 'DESTACADO',
         name: 'Dherma Science Night Reset Cream',
-        benefit: 'Crema nocturna de reparación celular que mejora la elasticidad y firmeza.',
+        benefit: 'Crema antiage de reparación nocturna que ayuda a equilibrar el exceso de cortisol del estrés crónico y redensifica.',
         size: '50 g',
         precio: 42900,
         descuento: 15,
-        actives: ['Complejo Reparador Nocturno', 'Péptidos', 'Ácido Hialurónico'],
-        usage: 'Aplicá cada noche sobre rostro, cuello y escote con movimientos ascendentes.',
+        actives: ['Metanona', 'Complejo de Silicio Orgánico', 'Ácido Hialurónico'],
+        usage: 'Aplicar por la noche sobre la piel limpia de rostro, cuello y escote. Masajear hasta su total penetración.',
         imagen: 'lidherma_dherma_science_night_reset_cream1_680xauto.jpg'
       },
       {
@@ -312,12 +312,12 @@
         category: 'DHERMA SCIENCE',
         badge: 'ANTIAGE',
         name: 'Dherma Science Proteo-C Solution',
-        benefit: 'Ampollas faciales antioxidantes y reafirmantes que combaten el envejecimiento cutáneo.',
-        size: '10 ampollas',
+        benefit: 'Ampollas antiage con proteoglicanos que unifican el tono, atenúan líneas de expresión y aportan luminosidad.',
+        size: '10 amp. x 2 ml',
         precio: 41500,
         descuento: 0,
-        actives: ['Proteoglicanos', 'Vitamina C', 'Ácido Hialurónico'],
-        usage: 'Agitá antes de usar y aplicá sobre la piel limpia de rostro y cuello.',
+        actives: ['Ácido Ascórbico', 'Ácido Hialurónico', 'Proteoglicanos', 'Papaína', 'Pantenol'],
+        usage: 'Aplicar el contenido de una ampolla sobre la piel limpia de rostro, cuello y escote.',
         imagen: 'lidherma_dherma_science_proteo_c_solution1_680xauto.jpg'
       },
 
@@ -328,12 +328,12 @@
         category: 'DHERMA SUN',
         badge: 'NUEVO',
         name: 'Dherma Sun FPS 50 con Color',
-        benefit: 'Protección solar alta con pigmentos minerales adaptables que unifican el tono.',
+        benefit: 'Protector solar facial fluido con color, resistente al agua, hipoalergénico y amigable con el microbioma.',
         size: '60 ml',
         precio: 33900,
         descuento: 0,
-        actives: ['Filtros Amplio Espectro', 'Pigmentos Minerales'],
-        usage: 'Distribuí de manera uniforme sobre el rostro cada mañana.',
+        actives: ['Filtros químicos y físicos', 'Bluescreen™', 'Vitamina E'],
+        usage: 'Agitar antes de usar. Aplicar 30 min antes de la exposición al sol y reaplicar cada 2 horas.',
         imagen: 'dherma_sun_color_nuevo_packaging_fondo_blanco1_autox301.png'
       },
       {
@@ -342,12 +342,12 @@
         category: 'DHERMA SUN',
         badge: 'DESTACADO',
         name: 'Dherma Sun Toque Seco FPS 50',
-        benefit: 'Alta protección UVA/UVB de amplio espectro y acabado mate sedoso sin brillo.',
+        benefit: 'Protector solar toque seco de rápida absorción para piel mixta y grasa. Protege de UVA, UVB y luz azul.',
         size: '60 ml',
         precio: 31900,
         descuento: 10,
-        actives: ['Filtros UVA/UVB Fotoestables', 'Vitamina E'],
-        usage: 'Aplicá como último paso de la rutina diurna y renová cada 2 horas.',
+        actives: ['Filtros químicos e híbridos', 'Bluescreen™', 'Vitamina E'],
+        usage: 'Agitar antes de usar. Aplicar 30 min antes de la exposición al sol y reaplicar cada 2 horas.',
         imagen: 'dherma_sun_toque_seco_nuevo_packaging_fondo_blanco1_autox301.png'
       },
       {
@@ -355,13 +355,13 @@
         line: 'DHERMA SUN',
         category: 'DHERMA SUN',
         badge: 'SOLAR',
-        name: 'Dherma Sun Protector Facial',
-        benefit: 'Fotoprotección facial diaria de textura liviana que previene el fotoenvejecimiento.',
-        size: '60 g',
+        name: 'Dherma Sun Fotoprotector Facial',
+        benefit: 'Protector solar facial de textura fluida y rápida absorción. Resistente al agua, sin parabenos y no oclusivo.',
+        size: '60 ml',
         precio: 30900,
         descuento: 0,
-        actives: ['Filtros UVA/UVB', 'Antioxidantes'],
-        usage: 'Aplicá generosamente 30 minutos antes de la exposición solar.',
+        actives: ['Filtros químicos', 'Bluescreen™', 'Vitamina E'],
+        usage: 'Agitar antes de usar. Aplicar 30 min antes de la exposición al sol y reaplicar cada 2 horas.',
         imagen: 'lid_dhermasun_1080x1080_facial1_autox301.jpg'
       },
 
@@ -371,13 +371,13 @@
         line: 'ESSENCIAL CARE',
         category: 'ESSENCIAL CARE',
         badge: 'ESENCIAL',
-        name: 'Essential Care Cleansing Gel',
-        benefit: 'Gel de higiene diaria equilibrante que limpia con suavidad todo tipo de piel.',
-        size: '150 g',
+        name: 'Essential Care Moisturizing Cleansing Gel',
+        benefit: 'Gel de limpieza humectante que elimina impurezas y maquillaje equilibrando la barrera protectora.',
+        size: '100 g',
         precio: 21900,
         descuento: 0,
-        actives: ['Tensioactivos Suaves', 'Extractos Botánicos'],
-        usage: 'Masajeá sobre rostro húmedo mañana y noche y enjuagá.',
+        actives: ['Polisacáridos naturales', 'Cocoanfoacetato de sodio', 'Vitamina E', 'Glicerina'],
+        usage: 'Aplicar con movimientos circulares sobre la piel húmeda del rostro. Enjuagar con agua.',
         imagen: 'cleansing_gel_essential_care_adaptada.png'
       },
       {
@@ -385,13 +385,13 @@
         line: 'ESSENCIAL CARE',
         category: 'ESSENCIAL CARE',
         badge: 'ESENCIAL',
-        name: 'Essential Care Gel Cream',
-        benefit: 'Emulsión liviana de hidratación diaria para mantener la piel fresca y suave.',
-        size: '50 g',
+        name: 'Essential Care Moisturizing Gel Cream',
+        benefit: 'Crema gel hidratante para piel mixta y grasa que retiene la humedad y mejora flexibilidad y elasticidad.',
+        size: '60 g',
         precio: 24900,
         descuento: 0,
-        actives: ['Agentes Hidratantes', 'Vitamina E'],
-        usage: 'Aplicá sobre piel limpia por la mañana y por la noche.',
+        actives: ['Saccharide Isomerate', 'Glicerina'],
+        usage: 'Aplicar sobre la piel limpia de rostro, cuello y escote, una o dos veces al día.',
         imagen: 'gel_cream_essential_care_adaptada.png'
       },
       {
@@ -400,12 +400,12 @@
         category: 'ESSENCIAL CARE',
         badge: 'NUTRICIÓN',
         name: 'Fórmula Intensive Care',
-        benefit: 'Emulsión nutritiva y reparadora para pieles secas o expuestas al clima frío.',
-        size: '50 g',
+        benefit: 'Crema para manos de rápida absorción que protege, suaviza y repara frente a factores climáticos.',
+        size: '100 g',
         precio: 26900,
         descuento: 0,
-        actives: ['Lípidos Emolientes', 'Vitamina E'],
-        usage: 'Distribuí suavemente sobre rostro y cuello limpios.',
+        actives: ['Aceite de Abisinia', 'Manteca de karité', 'Urea'],
+        usage: 'Aplicar el producto y masajear ambas manos hasta lograr una total penetración.',
         imagen: 'lidherma_formula_intensive_care1.jpg'
       },
 
@@ -415,13 +415,13 @@
         line: 'FORMULAS CORPORALES',
         category: 'FORMULAS CORPORALES',
         badge: 'CORPORAL',
-        name: 'Corporal Drenante Pro',
-        benefit: 'Emulsión corporal diseñada para favorecer la microcirculación y aliviar la sensación de pesadez.',
-        size: '250 g',
+        name: 'Fórmula Corporal Drenante',
+        benefit: 'Loción concentrada con fitoactivos y cafeína que mejora la apariencia de la piel con celulitis y piernas cansadas.',
+        size: '100 ml',
         precio: 29900,
         descuento: 0,
-        actives: ['Activos Drenantes', 'Extractos Vegetales'],
-        usage: 'Aplicá con masajes ascendentes en piernas y zonas deseadas.',
+        actives: ['Complejo fitoactivo drenante', 'Cafeína liposomal'],
+        usage: 'Rociar la zona a tratar, dejar actuar unos segundos. No se retira.',
         imagen: 'corporal_drenanterpro_imagen_web1.png'
       },
       {
@@ -429,13 +429,13 @@
         line: 'FORMULAS CORPORALES',
         category: 'FORMULAS CORPORALES',
         badge: 'CORPORAL',
-        name: 'Corporal Estrías Pro',
-        benefit: 'Tratamiento corporal que mejora la elasticidad y ayuda a atenuar la apariencia de estrías.',
-        size: '250 g',
+        name: 'Fórmula Corporal Estrías',
+        benefit: 'Loción con péptidos reparadores que estimulan la síntesis de colágeno para prevenir y disimular estrías.',
+        size: '100 ml',
         precio: 29900,
         descuento: 0,
-        actives: ['Centella Asiática', 'Colágeno', 'Elastina'],
-        usage: 'Masajeá suavemente en la zona afectada 1 a 2 veces por día.',
+        actives: ['Complejo para estrías (péptidos reparadores)'],
+        usage: 'Rociar la zona a tratar, dejar actuar unos segundos. No se retira.',
         imagen: 'corporal_estras_pro_imagen_web3.png'
       },
       {
@@ -443,13 +443,13 @@
         line: 'FORMULAS CORPORALES',
         category: 'FORMULAS CORPORALES',
         badge: 'CORPORAL',
-        name: 'Corporal Reductora Pro',
-        benefit: 'Emulsión modeladora de rápida absorción que mejora la firmeza y textura de la piel.',
-        size: '250 g',
+        name: 'Fórmula Corporal Reductora',
+        benefit: 'Loción con silicio y cafeína que actúa sinérgicamente para mejorar la apariencia de la piel con adiposidad.',
+        size: '100 ml',
         precio: 30900,
         descuento: 0,
-        actives: ['Cafeína', 'L-Carnitina'],
-        usage: 'Aplicá diariamente con masajes circulares vigorosos.',
+        actives: ['Complejo de cafeína y silicio', 'Complejo fitoactivo reductor'],
+        usage: 'Rociar la zona a tratar, dejar actuar unos segundos. No se retira.',
         imagen: 'corporal_reductora_pro_imagen_web.png'
       },
 
@@ -460,12 +460,12 @@
         category: 'HYALURONIC 4D',
         badge: 'HIGIENE',
         name: 'Hyaluronic 4D Cleansing Foam',
-        benefit: 'Espuma de limpieza suave que higieniza en profundidad dejando la piel hidratada.',
-        size: '150 ml',
+        benefit: 'Espuma de limpieza hidratante que remueve maquillaje e impurezas brindando suavidad y emoliencia.',
+        size: '145 ml',
         precio: 25900,
         descuento: 0,
-        actives: ['Ácido Hialurónico 4D', 'Agentes Limpiadores Suaves'],
-        usage: 'Aplicá sobre el rostro húmedo, masajeá suavemente y enjuagá.',
+        actives: ['Ácido Hialurónico 4D', 'Cera de Jojoba'],
+        usage: 'Colocar una pequeña cantidad de espuma, masajear con movimientos circulares y enjuagar con agua.',
         imagen: 'lidherma_hyaluronic_4d_cleansing_foam.jpg'
       },
       {
@@ -474,12 +474,12 @@
         category: 'HYALURONIC 4D',
         badge: 'DESTACADO',
         name: 'Hyaluronic 4D Rich Cream',
-        benefit: 'Crema nutritiva de hidratación multinivel ideal para pieles secas y clima frío.',
+        benefit: 'Crema emoliente con efecto relleno ideal para pieles secas y maduras que protege de la pérdida de agua.',
         size: '50 g',
         precio: 35900,
         descuento: 0,
-        actives: ['Ácido Hialurónico 4D', 'Manteca de Karité'],
-        usage: 'Aplicá mañana y noche sobre rostro, cuello y escote.',
+        actives: ['Ácido Hialurónico 4D', 'Fosfolípidos de girasol', 'Bioceramidas'],
+        usage: 'Aplicar una pequeña cantidad en rostro, cuello y escote. Esparcir suavemente hasta su total absorción.',
         imagen: 'lidherma_hyaluronic_4d_rich_cream.jpg'
       },
       {
@@ -488,12 +488,12 @@
         category: 'HYALURONIC 4D',
         badge: 'DESTACADO',
         name: 'Hyaluronic 4D Serum',
-        benefit: 'Concentrado hidratante multinivel con cuatro pesos moleculares de ácido hialurónico.',
-        size: '30 ml',
+        benefit: 'Concentrado sedoso con cuatro moléculas de ácido hialurónico que actúan en distintos niveles con efecto relleno.',
+        size: '30 g',
         precio: 34900,
         descuento: 10,
-        actives: ['Ácido Hialurónico 4D', 'Pantenol', 'Glicerina Vegetal'],
-        usage: 'Aplicá 3 a 4 gotas sobre la piel limpia de rostro y cuello mañana y noche.',
+        actives: ['Ácido Hialurónico 4D', 'Carrageninas'],
+        usage: 'Esparcir unas gotas sobre la piel limpia del rostro, cuello y escote. Repetir cada vez que se desee.',
         imagen: 'lidherma_hyaluronic_4d_serum.jpg'
       },
 
@@ -503,13 +503,13 @@
         line: 'HYDRAPORE',
         category: 'HYDRAPORE',
         badge: 'HIDRATACIÓN',
-        name: 'Hydrapore Loción',
-        benefit: 'Loción refrescante que equilibra, tonifica y prepara la piel para absorber activos.',
+        name: 'Hydrapore Moisturizing Lotion',
+        benefit: 'Loción hidratante con aquaporinas que alivia la tirantez y brinda elasticidad y suavidad inmediata.',
         size: '125 ml',
         precio: 22900,
         descuento: 0,
-        actives: ['Aquaporinas', 'Extractos Calmantes'],
-        usage: 'Brumizá o aplicá con algodón después de la limpieza.',
+        actives: ['Aquaporinas', 'Ácido Hialurónico', 'Carrageninas', 'Péptidos Biomiméticos'],
+        usage: 'Brumizar sobre la zona a tratar. Puede utilizarse varias veces al día.',
         imagen: 'hydrapore_lotion_125_ml.png'
       },
       {
@@ -517,13 +517,13 @@
         line: 'HYDRAPORE',
         category: 'HYDRAPORE',
         badge: 'CONTORNO',
-        name: 'Hydrapore Contorno de Ojos',
-        benefit: 'Gel crema liviano que hidrata intensamente y suaviza líneas por deshidratación.',
-        size: '15 g',
+        name: 'Hydrapore Eye Contour',
+        benefit: 'Contorno de ojos refrescante con práctico roll-on de acero que deja la mirada despejada y fresca.',
+        size: '15 ml',
         precio: 26900,
         descuento: 0,
-        actives: ['Aquaporinas', 'Ácido Hialurónico'],
-        usage: 'Aplicá con suaves golpecitos en el contorno ocular.',
+        actives: ['Aquaporinas', 'Ácido Hialurónico', 'Carrageninas'],
+        usage: 'Aplicar suavemente sobre la zona periocular cada vez que se crea necesario.',
         imagen: 'lidherma_hydrapore_contorno_de_ojos.jpg'
       },
       {
@@ -532,12 +532,12 @@
         category: 'HYDRAPORE',
         badge: 'DESTACADO',
         name: 'Hydrapore Gel Cream',
-        benefit: 'Hidratante facial que estimula los canales naturales de agua de la piel.',
+        benefit: 'Crema gel hidratante que transporta el agua entre las células y asegura hidratación profunda y duradera.',
         size: '50 g',
         precio: 28900,
         descuento: 0,
-        actives: ['Aquaporinas', 'Ácido Hialurónico'],
-        usage: 'Distribuí sobre el rostro limpio mañana y noche.',
+        actives: ['Aquaporinas', 'Ácido Hialurónico', 'Hialuronato de Silanol', 'Carrageninas'],
+        usage: 'Aplicar sobre la piel limpia de rostro, cuello y escote. Masajear suavemente hasta su total penetración.',
         imagen: 'lidherma_hydrapore_gel_cream.jpg'
       },
 
@@ -548,12 +548,12 @@
         category: 'LINEA ROJA',
         badge: 'ESPECIALISTA',
         name: 'Fórmula Despigmentante',
-        benefit: 'Emulsión aclarante orientada a atenuar manchas y unificar el tono cutáneo.',
-        size: '30 g',
+        benefit: 'Emulsión liviana con ácido tranexámico que regula la pigmentación y otorga un color uniforme y saludable.',
+        size: '50 g',
         precio: 32500,
         descuento: 0,
-        actives: ['Activos Despigmentantes', 'Antioxidantes'],
-        usage: 'Aplicá por la noche sobre la zona hiperpigmentada y usá FPS durante el día.',
+        actives: ['Ácido Tranexámico'],
+        usage: 'Aplicar sobre la piel limpia del rostro una vez al día por la noche. Usar FPS de día.',
         imagen: 'lidherma_formula_despigmentante.jpg'
       },
       {
@@ -562,12 +562,12 @@
         category: 'LINEA ROJA',
         badge: 'HIGIENE',
         name: 'Fórmula Jabón Líquido',
-        benefit: 'Higiene facial y corporal suave de uso diario para pieles sensibles o reactivas.',
-        size: '250 ml',
+        benefit: 'Gel de higiene que remueve impurezas y el exceso de sebo sin secar ni irritar la piel.',
+        size: '180 g',
         precio: 21500,
         descuento: 0,
-        actives: ['Tensioactivos Suaves'],
-        usage: 'Aplicá sobre piel húmeda, hacé espuma suave y enjuagá.',
+        actives: ['Cocoanfoacetato de sodio'],
+        usage: 'Aplicar con movimientos circulares y retirar con agua. Día y noche.',
         imagen: 'lidherma_formula_jabon_liquido.jpg'
       },
       {
@@ -576,12 +576,12 @@
         category: 'LINEA ROJA',
         badge: 'OJOS',
         name: 'Lumin Eyes',
-        benefit: 'Emulsión iluminadora para el contorno de ojos que ayuda a mejorar bolsas y ojeras.',
-        size: '15 g',
+        benefit: 'Emulsión descongestiva para párpados que mejora la apariencia de bolsas y ojeras y otorga luminosidad.',
+        size: '30 g',
         precio: 29900,
         descuento: 0,
-        actives: ['Péptidos', 'Pigmentos Iluminadores'],
-        usage: 'Aplicá con suaves toques en la zona periocular mañana y noche.',
+        actives: ['Bisabolol', 'Dióxido de titanio'],
+        usage: 'Aplicar con suaves masajes sobre la piel limpia del contorno del ojo.',
         imagen: 'lumin_eyes_nuevo_packaging_foto_adaptada.png'
       },
 
@@ -597,7 +597,7 @@
         precio: 29900,
         descuento: 0,
         actives: ['Niacinamida', 'Ceramidas'],
-        usage: 'Aplicá mañana y noche sobre el rostro limpio.',
+        usage: 'Aplicar mañana y noche sobre el rostro limpio.',
         imagen: 'niacinamide_cream.png'
       },
       {
@@ -605,13 +605,13 @@
         line: 'NIACINAMIDA',
         category: 'NIACINAMIDA',
         badge: 'HIGIENE',
-        name: 'Niacinamida Agua Micelar',
-        benefit: 'Limpieza suave sin enjuague que desmaquilla, calma y regula el sebo.',
+        name: 'Niacinamide+ Micellar Water',
+        benefit: 'Agua micelar con niacinamida y prebióticos que elimina impurezas, unifica el tono y equilibra el microbioma.',
         size: '190 ml',
         precio: 21900,
         descuento: 0,
-        actives: ['Niacinamida', 'Micelas Suaves'],
-        usage: 'Embebé un algodón y deslizalo suavemente por rostro y ojos.',
+        actives: ['Niacinamida', 'Activo posbiótico'],
+        usage: 'Embeber un disco de algodón y limpiar la piel del rostro, ojos y labios.',
         imagen: 'niacinamide_micellar_water.png'
       },
       {
@@ -619,13 +619,13 @@
         line: 'NIACINAMIDA',
         category: 'NIACINAMIDA',
         badge: 'DESTACADO',
-        name: 'Niacinamida Serum',
-        benefit: 'Concentrado multifunción que minimiza poros visibles, calma rojeces y unifica el tono.',
-        size: '30 ml',
+        name: 'Niacinamide+ Serum',
+        benefit: 'Gel fluido con Niacinamida 10% + Ácido Hialurónico que restaura la barrera, unifica el tono y regula el sebo.',
+        size: '30 g',
         precio: 31500,
         descuento: 0,
-        actives: ['Niacinamida Pura', 'Zinc'],
-        usage: 'Aplicá 3 a 4 gotas sobre piel limpia antes de tu crema.',
+        actives: ['Niacinamida 10%', 'Ácido Hialurónico'],
+        usage: 'Aplicar sobre la piel limpia de rostro, cuello y escote, una o dos veces al día.',
         imagen: 'niacinamide_serum.png'
       },
 
@@ -636,12 +636,12 @@
         category: 'PLASMA INFUSION',
         badge: 'ANTIAGE',
         name: 'Plasma Infusion Eye Contour',
-        benefit: 'Contorno de ojos rejuvenecedor que mejora la firmeza y reduce signos de fatiga.',
+        benefit: 'Contorno de ojos antiage que da firmeza a los párpados y mejora el aspecto de arrugas, bolsas y ojeras.',
         size: '15 g',
         precio: 36900,
         descuento: 0,
-        actives: ['Factores de Crecimiento Biomiméticos', 'Péptidos'],
-        usage: 'Aplicá mañana y noche alrededor del ojo con suaves toques.',
+        actives: ['Crocus Chrysanthus', 'Hexapéptido FOXO 3ª mimético', 'Extracto de Abisinia', 'Ácido Hialurónico'],
+        usage: 'Aplicar sobre la piel del contorno del ojo 1 o 2 veces al día.',
         imagen: 'lidherma_plasma_infusion_eye_contour.jpg'
       },
       {
@@ -650,12 +650,12 @@
         category: 'PLASMA INFUSION',
         badge: 'ANTIAGE',
         name: 'Plasma Infusion Face Cream',
-        benefit: 'Crema facial de rejuvenecimiento integral que devuelve volumen y vitalidad.',
+        benefit: 'Crema antiage emoliente que contribuye a la regeneración, aumentando luminosidad, tersura y grosor.',
         size: '50 g',
         precio: 39900,
         descuento: 0,
-        actives: ['Complejo Energizante', 'Ácido Hialurónico'],
-        usage: 'Distribuí sobre rostro, cuello y escote mañana y noche.',
+        actives: ['Crocus Chrysanthus', 'Complejo de cobre, zinc y magnesio', 'Hexapéptido FOXO 3ª mimético'],
+        usage: 'Aplicar sobre la piel limpia una o dos veces al día.',
         imagen: 'lidherma_plasma_infusion_face_cream.jpg'
       },
       {
@@ -664,12 +664,12 @@
         category: 'PLASMA INFUSION',
         badge: 'DESTACADO',
         name: 'Plasma Infusion Serum',
-        benefit: 'Sérum revitalizante de textura sedosa que estimula la renovación celular.',
-        size: '30 ml',
+        benefit: 'Gel fluido sedoso que minimiza arrugas y mejora la luminosidad, tersura e hidratación de la piel.',
+        size: '30 g',
         precio: 38900,
         descuento: 0,
-        actives: ['Factores de Crecimiento Biomiméticos', 'Silicio'],
-        usage: 'Aplicá sobre piel limpia antes de la crema hidratante.',
+        actives: ['Crocus Chrysanthus', 'Complejo cronoenergizante', 'Ácido Hialurónico'],
+        usage: 'Esparcir unas gotas de suero sobre la piel del rostro, cuello y escote.',
         imagen: 'lidherma_plasma_infusion_serum.jpg'
       },
 
@@ -679,13 +679,13 @@
         line: 'PROTECTOR SOLAR UVA PLUS',
         category: 'PROTECTOR SOLAR UVA PLUS',
         badge: 'SOLAR',
-        name: 'Protector Solar SPF 30 Spray',
-        benefit: 'Bruma solar de fácil aplicación y rápida absorción para rostro y cuerpo.',
-        size: '150 ml',
+        name: 'Protector Solar UVA Plus SPF 30 Spray',
+        benefit: 'Emulsión en spray liviana de excelente dispersión con antioxidantes que ayudan a prevenir el fotoenvejecimiento.',
+        size: '150 g',
         precio: 29900,
         descuento: 0,
-        actives: ['Filtros UVA/UVB', 'Vitamina E'],
-        usage: 'Rociá de forma uniforme 30 minutos antes de exponerte al sol y reaplicá.',
+        actives: ['Aceite de Argán', 'Filtros UVA/UVB'],
+        usage: 'Aplicar sobre la piel limpia antes de exponerse al sol. Reaplicar tras sudoración o agua.',
         imagen: 'lidherma_solares_spf_30_spray1_680xauto.jpg'
       },
 
@@ -696,12 +696,12 @@
         category: 'RADIAN C',
         badge: 'CORPORAL',
         name: 'Radian C Firming Body Cream',
-        benefit: 'Emulsión corporal con Vitamina C que aporta luminosidad, firmeza e hidratación.',
-        size: '250 g',
+        benefit: 'Crema corporal con Vitamina C y antioxidantes que mejora la firmeza y ayuda a atenuar manchas.',
+        size: '180 g',
         precio: 29500,
         descuento: 0,
-        actives: ['Vitamina C Estabilizada', 'Agentes Reafirmantes'],
-        usage: 'Aplicá diariamente en todo el cuerpo con suaves masajes.',
+        actives: ['Ethyl Ascorbic Acid', 'Alfa Arbutina', 'Resveratrol', 'Hexapéptido'],
+        usage: 'Colocar sobre la zona deseada y masajear hasta su total penetración.',
         imagen: 'lidherma_radian_c_firming_body_cream.jpg'
       },
       {
@@ -710,12 +710,12 @@
         category: 'RADIAN C',
         badge: 'MANOS',
         name: 'Radian C Hand Cream',
-        benefit: 'Crema de manos antioxidante que suaviza, protege y ayuda a prevenir manchas.',
+        benefit: 'Crema para manos liviana con Vitamina C y Manteca de Karité que evita la formación de manchas.',
         size: '50 g',
         precio: 16900,
         descuento: 0,
-        actives: ['Vitamina C', 'Manteca de Karité'],
-        usage: 'Reaplicá varias veces al día, especialmente después de lavar las manos.',
+        actives: ['Ethyl Ascorbic Acid', 'Manteca de Karité'],
+        usage: 'Aplicar sobre palmas y dorsos de las manos varias veces al día.',
         imagen: 'lidherma_radian_c_hand_cream.jpg'
       },
       {
@@ -724,12 +724,12 @@
         category: 'RADIAN C',
         badge: 'DESTACADO',
         name: 'Radian C Lightening Face Cream',
-        benefit: 'Crema facial iluminadora con Vitamina C que revitaliza pieles apagadas.',
+        benefit: 'Crema con Vitamina C que atenúa signos del envejecimiento, contribuye a la firmeza y unifica el tono.',
         size: '50 g',
         precio: 36500,
         descuento: 0,
-        actives: ['Vitamina C Estabilizada', 'Vitamina E'],
-        usage: 'Aplicá por la mañana y/o noche antes del protector solar.',
+        actives: ['Ethyl Ascorbic Acid', 'Alfa Arbutina', 'Manteca de Karité', 'Péptidos Biomiméticos'],
+        usage: 'Aplicar sobre el rostro limpio y seco, una o dos veces al día.',
         imagen: 'lidherma_radian_c_lightening_face_cream.jpg'
       },
 
@@ -739,13 +739,13 @@
         line: 'RENOVAGE',
         category: 'RENOVAGE',
         badge: 'ANTIAGE',
-        name: 'Renovage Normal & Oily Skin',
-        benefit: 'Emulsión antiage de textura liviana pensada para pieles normales a grasas.',
-        size: '50 g',
+        name: 'Renovage Normal and Oily Skin',
+        benefit: 'Crema renovadora para piel normal a grasa que atenúa arrugas, manchas y flacidez.',
+        size: '30 g',
         precio: 34900,
         descuento: 0,
-        actives: ['Activos Renovadores', 'Niacinamida'],
-        usage: 'Aplicá mañana y noche sobre rostro limpio.',
+        actives: ['Retinol', 'Vitamina C'],
+        usage: 'Aplicar por la noche sobre la piel limpia de rostro, cuello y escote.',
         imagen: 'renovage_normal_and_oil_skin_foto_producto_adaptada.png'
       },
       {
@@ -754,12 +754,12 @@
         category: 'RENOVAGE',
         badge: 'SENSIBLE',
         name: 'Renovage Sensitive Skin',
-        benefit: 'Tratamiento antiage calmante que fortalece la tolerancia de pieles sensibles.',
-        size: '50 g',
+        benefit: 'Crema renovadora para piel sensible con extracto enzimático. Apta embarazadas o en lactancia.',
+        size: '30 g',
         precio: 35900,
         descuento: 0,
-        actives: ['Agentes Calmantes', 'Complejo Reparador'],
-        usage: 'Distribuí suavemente sobre rostro y cuello limpios.',
+        actives: ['Fermento de Bacillus'],
+        usage: 'Aplicar sobre la piel limpia del rostro de día o de noche.',
         imagen: 'renovage_sensitive_skin_foto_producto_adaptada.png'
       },
       {
@@ -768,12 +768,12 @@
         category: 'RENOVAGE',
         badge: 'NUTRICIÓN',
         name: 'Renovage Ultra Dry Skin',
-        benefit: 'Crema rica antiage que nutre intensamente y restaura el confort en pieles muy secas.',
+        benefit: 'Crema renovadora para piel ultraseca que mejora la calidad y textura manteniendo hidratación y elasticidad.',
         size: '50 g',
         precio: 35900,
         descuento: 0,
-        actives: ['Lípidos Nutritivos', 'Ácido Hialurónico'],
-        usage: 'Aplicá mañana y noche en rostro, cuello y escote.',
+        actives: ['Ácido Hialurónico liposomado', 'AHA´s', 'Urea', 'Ácido lactobiónico'],
+        usage: 'Aplicar por la noche sobre la piel limpia de rostro, cuello y escote.',
         imagen: 'renovage_ultra_dry_skin_foto_producto_adaptada.png'
       },
 
@@ -783,13 +783,13 @@
         line: 'RETINOL A+',
         category: 'RETINOL A+',
         badge: 'RENOVACIÓN',
-        name: 'Retinol A+ Emulsión',
-        benefit: 'Fórmula renovadora que mejora la textura cutánea y atenúa arrugas finas.',
-        size: '30 g',
+        name: 'Retinol A+ Emulsion',
+        benefit: 'Emulsión nocturna con Retinol y Nicotinamida ideal para piel mixta y grasa.',
+        size: '30 ml',
         precio: 33900,
         descuento: 0,
-        actives: ['Retinol', 'Vitamina E'],
-        usage: 'Aplicá por la noche sobre piel limpia y usá FPS 50 al día siguiente.',
+        actives: ['Retinol', 'Niacinamida'],
+        usage: 'Comenzar 3 veces por semana por la noche alternando los días. Usar protector solar de día.',
         imagen: 'emulsin_a_adaptada.png'
       },
       {
@@ -797,13 +797,13 @@
         line: 'RETINOL A+',
         category: 'RETINOL A+',
         badge: 'NOCHE',
-        name: 'Retinol A+ Emulsion Cream',
-        benefit: 'Crema nocturna antiedad que estimula la renovación celular y la firmeza.',
+        name: 'Retinol A+ Cream',
+        benefit: 'Crema nocturna con Retinol y Aceite de Abisinia que previene signos de envejecimiento y unifica el tono.',
         size: '50 g',
         precio: 35900,
         descuento: 0,
-        actives: ['Retinol Encapsulado', 'Ceramidas'],
-        usage: 'Aplicá por las noches en rostro y cuello evitando el contorno ocular.',
+        actives: ['Retinol', 'Aceite de Abisinia'],
+        usage: 'Comenzar 3 veces por semana por la noche alternando los días. Usar protector solar de día.',
         imagen: 'lidherma_retinol_a_emulsion_cream.jpg'
       },
       {
@@ -812,12 +812,12 @@
         category: 'RETINOL A+',
         badge: 'USO DIARIO',
         name: 'Retinol A+ Daily Cream',
-        benefit: 'Crema diaria de renovación suave para pieles acostumbradas al retinol.',
+        benefit: 'Crema suave con Retinol y Ácido Hialurónico apta para usar de día o de noche todo el año.',
         size: '50 g',
         precio: 34900,
         descuento: 0,
-        actives: ['Vitamina A', 'Agentes Hidratantes'],
-        usage: 'Aplicá diariamente acompañada de fotoprotección solar.',
+        actives: ['Retinol', 'Ácido Hialurónico'],
+        usage: 'Aplicar sobre piel limpia de rostro, cuello y escote. Usar siempre protector solar de día.',
         imagen: 'lidherma_retinol_a_emulsion_daily_cream.jpg'
       },
 
@@ -828,12 +828,12 @@
         category: 'SILVER AGE',
         badge: 'PIELES MADURAS',
         name: 'Silver Age Day Cream',
-        benefit: 'Crema de día redensificante que nutre y protege las pieles maduras.',
+        benefit: 'Crema hidratante de día que repone Calcio y Vitamina D con cronopéptidos para una piel más firme.',
         size: '50 g',
         precio: 36900,
         descuento: 0,
-        actives: ['Péptidos Redensificantes', 'Filtros UV'],
-        usage: 'Aplicá cada mañana sobre rostro, cuello y escote.',
+        actives: ['Calcio', 'Cronopéptido', 'Omegas', 'Manteca de karité', 'Fosfolípidos de girasol'],
+        usage: 'Aplicar una pequeña cantidad por la mañana en rostro, cuello y escote.',
         imagen: 'lidherma_silver_age_day_cream.jpg'
       },
       {
@@ -842,12 +842,12 @@
         category: 'SILVER AGE',
         badge: 'PIELES MADURAS',
         name: 'Silver Age Night Cream',
-        benefit: 'Crema nocturna nutritiva que recupera la firmeza y confort durante el descanso.',
+        benefit: 'Crema emoliente nocturna con Calcio y Antioxidantes que mejora la estructura de sostén y reparación.',
         size: '50 g',
         precio: 37900,
         descuento: 0,
-        actives: ['Complejo Nutritivo', 'Ceramidas'],
-        usage: 'Aplicá cada noche sobre la piel limpia.',
+        actives: ['Calcio', 'Betacarotenos', 'Omegas', 'Manteca de karité', 'Fosfolípidos de girasol'],
+        usage: 'Aplicar una pequeña cantidad por la noche en rostro, cuello y escote.',
         imagen: 'lidherma_silver_age_night_cream.jpg'
       },
 
@@ -857,13 +857,13 @@
         line: 'SKINBIOMA',
         category: 'SKINBIOMA',
         badge: 'MICROBIOMA',
-        name: 'Skinbioma Agua Micelar',
-        benefit: 'Limpieza prebiótica suave que remueve impurezas cuidando la flora cutánea.',
+        name: 'Skinbioma Micellar Water',
+        benefit: 'Agua micelar con prebióticos que limpia, desmaquilla e hidrata protegiendo la microbiota cutánea.',
         size: '190 ml',
         precio: 22900,
         descuento: 0,
-        actives: ['Prebióticos', 'Micelas Suaves'],
-        usage: 'Deslizá con un algodón sobre rostro, ojos y labios sin enjuagar.',
+        actives: ['Hidrolizado de yogurt', 'Inulina Vegetal', 'Aloe Vera', 'Betaína'],
+        usage: 'Embeber un disco de algodón y limpiar la piel del rostro. Enjuagar si fuera necesario.',
         imagen: 'lidherma_skinbioma_micelar_water.jpg'
       },
       {
@@ -885,13 +885,13 @@
         line: 'SKINBIOMA',
         category: 'SKINBIOMA',
         badge: 'MICROBIOMA',
-        name: 'Skinbioma Loción',
-        benefit: 'Bruma tonificante que restaura el equilibrio del microbioma y calma la piel.',
+        name: 'Skinbioma Face Lotion',
+        benefit: 'Loción hidratante fresca y reparadora con complejo prebiótico que otorga brillo y luminosidad.',
         size: '125 ml',
         precio: 23900,
         descuento: 0,
-        actives: ['Prebióticos', 'Extractos Calmantes'],
-        usage: 'Brumizá sobre el rostro limpio antes de tu sérum o crema.',
+        actives: ['Hidrolizado de yogurt', 'Inulina Vegetal', 'Oligosacáridos', 'Fosfolípidos de girasol'],
+        usage: 'Brumizar sobre la piel limpia de rostro, cuello y escote. Repetir cada vez que se crea necesario.',
         imagen: 'lotion_skinbioma_adaptada.png'
       },
 
@@ -945,13 +945,13 @@
         line: 'SUPER',
         category: 'SUPER',
         badge: 'PESTAÑAS',
-        name: 'Super Eyes & Lash',
-        benefit: 'Tratamiento fortalecedor para pestañas y contorno ocular que mejora la densidad.',
+        name: 'Super Global Repair',
+        benefit: 'Crema para el contorno de ojos que reduce bolsas, ojeras y arrugas. Libre de fragancia.',
         size: '15 g',
         precio: 28900,
         descuento: 0,
-        actives: ['Péptidos Fortalecedores', 'Pantenol'],
-        usage: 'Aplicá mañana y noche sobre la línea de pestañas y contorno limpio.',
+        actives: ['Phyto Eyes', 'Complejo de cafeína y silicio', 'Ácido Hialurónico'],
+        usage: 'Aplicar en la zona periocular, una o dos veces por día.',
         imagen: 'super_eyes_lash_adaptada3_680xauto.png'
       },
       {
@@ -959,13 +959,13 @@
         line: 'SUPER',
         category: 'SUPER',
         badge: 'MANCHAS',
-        name: 'Super Serum Dark Spot Repair',
-        benefit: 'Sérum concentrado corrector que ayuda a disminuir manchas y unificar el tono.',
+        name: 'Super Dark Spot Repair',
+        benefit: 'Sérum despigmentante concentrado que aclara manchas oscuras y protege frente a la luz azul.',
         size: '30 ml',
         precio: 34900,
         descuento: 0,
-        actives: ['Activos Despigmentantes', 'Niacinamida'],
-        usage: 'Aplicá por la noche y combiná con protector solar FPS 50 durante el día.',
+        actives: ['Fermento de arroz integral', 'Ácido Tranexámico', 'Niacinamida'],
+        usage: 'Aplicar por la noche sobre la piel limpia de rostro, cuello y escote.',
         imagen: 'super_serum_dark_spot_repair_adaptada3_680xauto.png'
       },
       {
@@ -973,13 +973,13 @@
         line: 'SUPER',
         category: 'SUPER',
         badge: 'HIDRATACIÓN',
-        name: 'Super Serum Moisturizer',
-        benefit: 'Sérum ultra hidratante de rápida absorción para devolver suavidad inmediata.',
+        name: 'Super Moisturizer',
+        benefit: 'Sérum concentrado con Ácido Hialurónico de tres pesos moleculares, Niacinamida y Posbióticos.',
         size: '30 ml',
         precio: 33900,
         descuento: 0,
-        actives: ['Ácido Hialurónico', 'Complejo Humectante'],
-        usage: 'Aplicá 3 gotas sobre piel limpia mañana y noche.',
+        actives: ['Ácido Hialurónico triple peso', 'Niacinamida', 'Posbióticos'],
+        usage: 'Aplicar sobre la piel limpia de rostro, cuello y escote, una o dos veces al día.',
         imagen: 'super_serum_moisturizer_adaptada3_680xauto.png'
       },
 
@@ -989,13 +989,13 @@
         line: 'TENSE COMPLEX',
         category: 'TENSE COMPLEX',
         badge: 'FIRMEZA',
-        name: 'Tense Complex Emulsión',
-        benefit: 'Emulsión reafirmante de textura liviana que mejora la elasticidad facial.',
-        size: '50 g',
+        name: 'Tense Complex Emulsion',
+        benefit: 'Emulsión sedosa con efecto lifting símil bótox que mejora líneas de expresión.',
+        size: '30 g',
         precio: 35900,
         descuento: 0,
-        actives: ['Complejo Tensor', 'Péptidos'],
-        usage: 'Aplicá con movimientos ascendentes sobre rostro y cuello.',
+        actives: ['Hidrolizado de proteína de trigo', 'Argireline® Amplified', 'Ácido Hialurónico'],
+        usage: 'Aplicar con dosificador sobre el tercio superior del rostro 2 a 3 veces al día.',
         imagen: 'tense_complex_emulsion_adaptada_3_450xauto.png'
       },
       {
@@ -1004,12 +1004,12 @@
         category: 'TENSE COMPLEX',
         badge: 'FIRMEZA',
         name: 'Tense Complex Face Cream',
-        benefit: 'Crema facial de efecto tensor que redefine el óvalo facial.',
+        benefit: 'Crema con efecto tensor que proporciona firmeza y turgencia cutánea.',
         size: '50 g',
         precio: 37900,
         descuento: 0,
-        actives: ['Activos Reafirmantes', 'Ácido Hialurónico'],
-        usage: 'Distribuí mañana y noche en rostro, cuello y escote.',
+        actives: ['Hidrolizado de proteína de trigo', 'Polisacáridos de acacia'],
+        usage: 'Aplicar cantidad suficiente sobre la piel limpia y seca de rostro y cuello.',
         imagen: 'tense_complex_face_cream1_450xauto.jpg'
       },
       {
@@ -1018,12 +1018,12 @@
         category: 'TENSE COMPLEX',
         badge: 'DESTACADO',
         name: 'Tense Complex Serum',
-        benefit: 'Sérum concentrado de efecto lifting inmediato y firmeza progresiva.',
-        size: '30 ml',
+        benefit: 'Gel fluido ligero de rápida absorción con efecto tensor para mayor firmeza y turgencia.',
+        size: '30 g',
         precio: 36900,
         descuento: 0,
-        actives: ['Polímeros Tensores', 'Péptidos'],
-        usage: 'Aplicá antes de tu crema habitual mañana y noche.',
+        actives: ['Hidrolizado de proteína de trigo', 'Polisacáridos de acacia'],
+        usage: 'Aplicar cantidad suficiente sobre la piel limpia y seca de rostro y cuello.',
         imagen: 'tense_complex_serum1_450xauto.jpg'
       },
 
@@ -1034,12 +1034,12 @@
         category: 'TOTAL BRONCE',
         badge: 'AUTOBRONCEANTE',
         name: 'Total Bronze',
-        benefit: 'Autobronceante progresivo de acabado natural y uniforme sin exposición solar.',
+        benefit: 'Autobronceante con extracto de nuez y aloe para un bronceado sin sol natural, uniforme y progresivo.',
         size: '150 g',
         precio: 27900,
         descuento: 0,
-        actives: ['DHA Vegetal', 'Agentes Hidratantes'],
-        usage: 'Exfoliá previamente, aplicá de forma pareja y lavá tus manos al finalizar.',
+        actives: ['Aloe Vera', 'Dihidroxiacetona', 'Extracto de nuez'],
+        usage: 'Aplicar sobre la piel limpia previamente exfoliada e hidratada de manera pareja.',
         imagen: 'ldh_total_bronze_150g_mobile_001_680xauto.jpg'
       },
 
@@ -1050,12 +1050,12 @@
         category: 'VITA SHIEELD',
         badge: 'ANTIOXIDANTE',
         name: 'Vita Shield Ageless Complex',
-        benefit: 'Complejo multivitamínico antiedad que protege frente al estrés oxidativo.',
-        size: '30 g',
+        benefit: 'Crema antiage con multivitaminas y péptidos que mejora la función barrera y la producción de colágeno.',
+        size: '50 g',
         precio: 33900,
         descuento: 0,
-        actives: ['Vitaminas A, C y E', 'Antioxidantes'],
-        usage: 'Aplicá diariamente sobre rostro y cuello limpios.',
+        actives: ['Complejo multivitamínico', 'Matrikinas específicas'],
+        usage: 'Aplicar sobre la piel limpia del rostro, cuello y escote. Día y noche.',
         imagen: 'lidherma_vita_shield_ageless_comple.jpg'
       },
       {
@@ -1064,12 +1064,12 @@
         category: 'VITA SHIEELD',
         badge: 'HIDRATACIÓN',
         name: 'Vita Shield Hydra Complex',
-        benefit: 'Emulsión hidratante con vitaminas que refuerza la barrera cutánea.',
-        size: '30 g',
+        benefit: 'Crema gel con multivitaminas y ácido hialurónico que defiende del estrés oxidativo y retiene la humedad.',
+        size: '50 g',
         precio: 32900,
         descuento: 0,
-        actives: ['Complejo Vitamínico', 'Ácido Hialurónico'],
-        usage: 'Distribuí suavemente sobre piel limpia mañana y noche.',
+        actives: ['Complejo multivitamínico', 'Ácido Hialurónico Liposomado'],
+        usage: 'Aplicar sobre la piel limpia del rostro, cuello y escote. Día y noche.',
         imagen: 'lidherma_vita_shield_hydra_complex.jpg'
       }
     ];
@@ -1578,7 +1578,6 @@
           const c = COMBOS.find(x => x.id === item.id);
           if (c) subtotal += getComboPricing(c).finalTotal * item.qty;
         }
-        // Los ítems 'custom' no suman precio hasta que se coticen
       });
       let discount = 0;
       if (appliedCoupon && subtotal > 0) {
@@ -1654,7 +1653,6 @@
         }).join('');
       }
 
-      // Mostrar/ocultar avisos de cotización y datos bancarios
       document.getElementById('quoteWarningBanner').classList.toggle('hidden', !hasCustom);
       document.getElementById('summaryQuoteNote').classList.toggle('hidden', !hasCustom);
       document.getElementById('whatsappBtnLabel').textContent = hasCustom
@@ -1791,3 +1789,172 @@
       renderOrderDrawer();
       initBankDetails();
     });
+  
+    // Iconos SVG minimalistas para lectura rápida
+    const ICONS = {
+      sparkle: `<svg class="w-3.5 h-3.5 text-lidherma-red shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z"/></svg>`,
+      size: `<svg class="w-3.5 h-3.5 text-lidherma-muted shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg>`,
+      actives: `<svg class="w-4 h-4 text-lidherma-red shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg>`,
+      usage: `<svg class="w-4 h-4 text-lidherma-black shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
+      tag: `<svg class="w-3 h-3 text-lidherma-red shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.568 3H5.25A2.25 2.25 0 003 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 005.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 009.568 3z"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 6h.008v.008H6V6z"/></svg>`
+    };
+
+    function renderProductsGrid() {
+      const grid = document.getElementById('productsGrid');
+      const emptyBox = document.getElementById('emptySearchBox');
+      const activeParent = PARENT_CATEGORIES.find(p => p.id === currentParent);
+
+      const filtered = PRODUCTS.filter(p => {
+        let matchCat = true;
+        if (currentCategory !== 'TODOS') {
+          matchCat = p.category === currentCategory;
+        } else if (activeParent && activeParent.lines.length > 0) {
+          matchCat = activeParent.lines.includes(p.category);
+        }
+        const matchQuery = !currentSearch ||
+          p.name.toLowerCase().includes(currentSearch) ||
+          p.line.toLowerCase().includes(currentSearch) ||
+          p.benefit.toLowerCase().includes(currentSearch) ||
+          (p.actives && p.actives.join(' ').toLowerCase().includes(currentSearch));
+        return matchCat && matchQuery;
+      });
+      document.getElementById('productCountLabel').textContent = `${filtered.length} producto${filtered.length === 1 ? '' : 's'}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        const rawQuery = (document.getElementById('catalogInlineSearchInput')?.value || document.getElementById('catalogSearchInput')?.value || '').trim();
+        document.getElementById('missingProductName').textContent = rawQuery || 'este producto';
+        emptyBox.classList.remove('hidden');
+        return;
+      }
+      emptyBox.classList.add('hidden');
+      grid.innerHTML = filtered.map(prod => {
+        const finalPrice = getProductFinalPrice(prod);
+        const hasDiscount = prod.descuento > 0;
+        const primaryActive = prod.actives && prod.actives.length > 0 ? prod.actives[0] : '';
+        return `
+        <article class="group border border-lidherma-border bg-white flex flex-col justify-between hover:border-lidherma-black/50 hover:shadow-md transition">
+          <div>
+            <div onclick="openProductModal('${prod.id}')" class="relative aspect-square bg-[#F8F8F8] p-6 overflow-hidden cursor-pointer flex items-center justify-center">
+              ${hasDiscount
+                ? `<span class="absolute top-3 left-3 z-10 bg-lidherma-red text-white text-[11px] font-extrabold tracking-wider uppercase px-2.5 py-1 rounded-sm shadow-sm">
+                     ${prod.descuento}% OFF
+                   </span>`
+                : `<span class="absolute top-3 left-3 z-10 bg-lidherma-black text-white text-[9px] font-bold tracking-[0.16em] uppercase px-2 py-1">
+                     ${prod.badge}
+                   </span>`
+              }
+              <img 
+                src="${getProductImg(prod)}" 
+                loading="lazy"
+                onerror="this.src='${CONFIG.fallbackImg}'"
+                alt="${prod.name}"
+                class="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-5 pb-3 space-y-2.5">
+              <div class="flex items-center justify-between gap-2 text-[10px] font-bold tracking-[0.16em] uppercase">
+                <span class="text-lidherma-red flex items-center gap-1">${ICONS.tag} ${prod.line}</span>
+                <span class="text-lidherma-muted flex items-center gap-1">${ICONS.size} ${prod.size}</span>
+              </div>
+              <h3 onclick="openProductModal('${prod.id}')" class="font-display font-bold text-sm text-lidherma-black leading-snug cursor-pointer group-hover:text-lidherma-red transition">
+                ${prod.name}
+              </h3>
+              <div class="flex items-start gap-2">
+                ${ICONS.sparkle}
+                <p class="text-xs text-lidherma-muted line-clamp-2 leading-relaxed">${prod.benefit}</p>
+              </div>
+              ${primaryActive ? `
+              <div class="pt-1">
+                <span class="inline-flex items-center gap-1.5 bg-lidherma-alabaster border border-lidherma-border px-2.5 py-1 text-[10px] font-semibold text-lidherma-black rounded-sm truncate max-w-full">
+                  <span class="w-1.5 h-1.5 rounded-full bg-lidherma-red shrink-0"></span>
+                  <span class="truncate">${primaryActive}</span>
+                </span>
+              </div>` : ''}
+            </div>
+          </div>
+          <div class="p-5 pt-2 space-y-2.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-display font-extrabold text-xl text-lidherma-black">${formatARS(finalPrice)}</span>
+              ${hasDiscount
+                ? `<span class="text-xs text-lidherma-muted line-through">${formatARS(prod.precio)}</span>
+                   <span class="bg-red-50 text-lidherma-red border border-red-200 text-[10px] font-extrabold px-2 py-0.5 rounded-full">-${prod.descuento}%</span>`
+                : ''
+              }
+            </div>
+            <button 
+              onclick="addItemToOrder('product', '${prod.id}', true)"
+              class="w-full bg-lidherma-black hover:bg-lidherma-red text-white text-[11px] font-bold tracking-[0.14em] uppercase py-3.5 px-4 transition"
+            >
+              AGREGAR AL PEDIDO
+            </button>
+          </div>
+        </article>`;
+      }).join('');
+    }
+
+    // MODAL DETALLE CON ICONOS Y ESTRUCTURA ESCANEABLE
+    function openProductModal(id) {
+      const prod = PRODUCTS.find(p => p.id === id);
+      if (!prod) return;
+      const finalPrice = getProductFinalPrice(prod);
+      document.getElementById('productModalBody').innerHTML = `
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-6 items-start">
+          <div class="relative sm:col-span-5 bg-[#F8F8F8] p-6 aspect-square overflow-hidden border border-lidherma-border flex items-center justify-center">
+            ${prod.descuento > 0
+              ? `<span class="absolute top-3 left-3 z-10 bg-lidherma-red text-white text-xs font-extrabold uppercase px-3 py-1.5 rounded-sm shadow-md">${prod.descuento}% OFF</span>`
+              : ''
+            }
+            <img src="${getProductImg(prod)}" onerror="this.src='${CONFIG.fallbackImg}'" alt="${prod.name}" class="w-full h-full object-contain" />
+          </div>
+          <div class="sm:col-span-7 space-y-4">
+            <div>
+              <div class="flex flex-wrap items-center gap-3 text-[10px] font-bold tracking-[0.18em] uppercase">
+                <span class="text-lidherma-red flex items-center gap-1">${ICONS.tag} ${prod.line}</span>
+                <span class="text-lidherma-muted flex items-center gap-1">${ICONS.size} ${prod.size}</span>
+              </div>
+              <h3 class="font-display font-extrabold text-xl text-lidherma-black mt-1.5">${prod.name}</h3>
+              <div class="flex items-center gap-2.5 mt-2">
+                <span class="font-display font-extrabold text-2xl text-lidherma-black">${formatARS(finalPrice)}</span>
+                ${prod.descuento > 0 ? `<span class="text-sm text-lidherma-muted line-through">${formatARS(prod.precio)}</span><span class="bg-red-50 text-lidherma-red border border-red-200 text-xs font-extrabold px-2.5 py-0.5 rounded-full">-${prod.descuento}%</span>` : ''}
+              </div>
+            </div>
+
+            <!-- Bloques con iconos para lectura rápida -->
+            <div class="space-y-3 border-t border-lidherma-border pt-4">
+              <div class="flex items-start gap-2.5">
+                ${ICONS.sparkle}
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-wider text-lidherma-black">Beneficios</p>
+                  <p class="text-xs text-lidherma-muted leading-relaxed mt-0.5">${prod.benefit}</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-2.5 bg-lidherma-alabaster p-3.5 border border-lidherma-border">
+                ${ICONS.actives}
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-wider text-lidherma-black">Activos principales</p>
+                  <div class="flex flex-wrap gap-1.5 mt-1.5">
+                    ${prod.actives.map(a => `<span class="bg-white border border-lidherma-border text-[10px] font-semibold text-lidherma-black px-2 py-0.5 rounded-sm">${a}</span>`).join('')}
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-2.5">
+                ${ICONS.usage}
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-wider text-lidherma-black">Modo de uso</p>
+                  <p class="text-xs text-lidherma-muted leading-relaxed mt-0.5">${prod.usage}</p>
+                </div>
+              </div>
+            </div>
+
+            <button onclick="addItemToOrder('product', '${prod.id}', true); closeProductModal();" class="w-full bg-lidherma-black hover:bg-lidherma-red text-white text-[11px] font-bold tracking-[0.14em] uppercase py-3.5 transition">
+              AGREGAR AL PEDIDO
+            </button>
+          </div>
+        </div>`;
+      const modal = document.getElementById('productModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }

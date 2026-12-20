@@ -254,7 +254,8 @@
     //  FUNCIONES INTERNAS
     // =========================================================================
 
-    const CATEGORIES = ['TODOS', 'HIDRATACIÓN', 'ANTIAGE', 'LIMPIEZA', 'SOLARES', 'MAQUILLAJE SKINCOLOR'];
+    const CATEGORIES = ['TODOS', 'RADIAN C', 'HYALURONIC 4D', 'SKINBIOMA', 'BIOSMOTIC', 'CELLACTIVE',
+       'COLLAGEN', 'RETINOL A+', 'ACNEX DEPURE', 'AQUA SHOT', 'FORMULAS CORPORALES'];
     let currentCategory = 'TODOS';
     let currentSearch = '';
     let orderCart = [];
